@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="237" viewBox="0 0 272 237">
+<defs>
+<clipPath id="a"><path id="c" d="M2.5 178C2.5 82 62 22 136 22C214 22 270.5 82 270.5 178Z"/></clipPath>
+<clipPath id="b"><path id="v" d="M8 188Q8 182 14 178Q136 102 258 178Q264 182 264 188V215C264 228 252 234 241 233Q136 177 31 233C20 234 8 228 8 215Z"/></clipPath>
+</defs>
+<use href="#c" fill="#f866a7"/>
+<g clip-path="url(#a)"><use href="#c" x="-13" fill="#fb90bc"/><path d="M8 174Q136 94 264 174" fill="none" stroke="#f070a8" stroke-width="12"/></g>
+<path d="M56 104C62 72 82 48 110 36C96 56 84 78 76 102C72 108 60 108 56 104Z" fill="#fdc0db"/>
+<path d="M136 24V140M120 25C72 40 40 80 30 150M152 25C200 40 232 80 242 150" fill="none" stroke="#ea5f9a" stroke-width="4.5"/>
+<use href="#c" fill="none" stroke="#b5296a" stroke-width="4.5"/>
+<use href="#v" fill="#f2649f"/>
+<g clip-path="url(#b)"><use href="#v" y="-8" fill="#fb94c0"/></g>
+<path d="M18 188V204Q18 213 30 212Q136 141 242 212Q254 213 254 204V188" fill="none" stroke="#ee659f" stroke-width="3.5"/>
+<use href="#v" fill="none" stroke="#b5296a" stroke-width="4.5" stroke-linejoin="round"/>
+<ellipse cx="136" cy="15" rx="23" ry="11.5" fill="#fb90bc" stroke="#b5296a" stroke-width="4.5"/>
+</svg>

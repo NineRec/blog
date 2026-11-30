@@ -8,5 +8,5 @@
 <use href="#q" fill="#fed634" stroke="#fed634" stroke-width="16.3"/>
 </g>
 <g mask="url(#m)"><ellipse cx="143.9" cy="88.4" rx="113.8" ry="124.2" transform="rotate(-146 143.9 88.4)" fill="#fde660"/></g>
-<ellipse cx="80.2" cy="52.4" rx="30.6" ry="9.5" transform="rotate(140 80.2 52.4)" fill="#fffef9"/>
+<path d="M78 38C62 48 48 64 40 84C38 92 46 95 50 88C58 70 70 56 86 46C93 41 85 33 78 38Z" fill="#fff3a4"/>
 </svg>

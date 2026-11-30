@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="244" viewBox="0 0 284 244">
+<clipPath id="c"><path id="b" clip-rule="evenodd" fill-rule="evenodd" d="M.5 160C.5 128 26 100 64 92H220C258 100 280.5 128 280.5 160A140 80.4 0 0 1 .5 160ZM39.5 167a101.5 38.5 0 1 0 203 0a101.5 38.5 0 1 0-203 0Z"/></clipPath>
+<clipPath id="k"><path id="p" d="M144 31.5C133.8 19.6 120.2 17.5 106.6 17.5C79.4 17.5 62.5 36.6 62.5 60C62.5 95.7 115.3 129.6 144 154C172.7 129.6 226.5 95.7 226.5 60C226.5 36.6 208.6 17.5 181.4 17.5C167.8 17.5 154.2 19.6 144 31.5Z"/></clipPath>
+<use href="#b" fill="#e89b11"/>
+<g clip-path="url(#c)">
+<ellipse cx="140.5" cy="150" rx="140" ry="82" fill="#fac43a"/>
+<ellipse cx="141" cy="150" rx="101.5" ry="38.5" fill="#e89b11"/>
+<path fill="#ffe48a" d="M14 140C18 120 34 104 58 94C62 92 66 98 62 101C42 112 28 126 22 144C20 150 13 146 14 140Z"/>
+</g>
+<use href="#b" fill="none" stroke="#9e5c00" stroke-width="5"/>
+<path fill="#fbc93c" stroke="#a35e06" stroke-width="5" stroke-linejoin="round" d="M144 16C132 5.4 116 3.5 100 3.5C68 3.5 47.5 27.6 47.5 57C47.5 99.4 110.2 139.5 144 168.5C177.8 139.5 240.5 99.4 240.5 57C240.5 27.6 220 3.5 188 3.5C172 3.5 156 5.4 144 16Z"/>
+<use href="#p" fill="#e9336f"/>
+<g clip-path="url(#k)">
+<path fill="#fb86be" d="M100 52L144 60L144 152L84 104Z"/>
+<path fill="#f2609a" d="M144 60L178 38L204 76L168 116L144 152Z"/>
+<path fill="#f9e3ef" d="M74 70C74 46 90 31 112 29C119 29 120 39 113 40C99 43 90 54 87 70C85 79 74 79 74 70Z"/>
+</g>
+<use href="#p" fill="none" stroke="#b02a40" stroke-width="3"/>
+</svg>

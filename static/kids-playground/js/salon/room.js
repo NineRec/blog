@@ -7,7 +7,8 @@ import { Rig } from './rig.js';
 import { Hair } from './hair.js';
 import { PaintLayer, image } from './paint.js';
 import { tinted, productTint } from './tint.js';
-import { backdrop, img, ART, doneButton } from './ui.js';
+import { backdrop, img, url, ART, doneButton } from './ui.js';
+import { zoneBox, zoneMask } from './zones.js';
 import { customer, look, hairOf, saveLook } from './look.js';
 
 export const SHELF_W = 300;
@@ -35,11 +36,15 @@ export const productArt = (pics, key, col, kind = '', cls = '', fallback = key) 
   return col ? `${prop(fallback, cls)}<i class="sl-dot" style="background:${bg}"></i>` : prop(fallback, cls);
 };
 
-/** The makeup and spa layers on her face, in the order they sit. */
+/**
+ * The makeup and spa layers on her face, in the order they sit: [key, shape (a zone, else a mask), slot, options].
+ * `store` is the name the paint is kept under in her look: a new name when a layer's box changed (old paint would land
+ * in the wrong place).
+ */
 const FACE = [
   ['glow', 'face', 'lids', { blend: 'screen', opacity: 0.55 }],
-  ['blush', 'face', 'lids', { blend: 'multiply', opacity: 0.8 }],
-  ['shadow', 'lids', 'lids', { opacity: 0.85 }],
+  ['blush', 'cheeks', 'lids', { blend: 'multiply', opacity: 0.8, store: 'cheeks' }],
+  ['shadow', 'lids', 'lids', { opacity: 0.85, store: 'lidPaint' }],
   ['lips', 'lips', 'lips', { blend: 'multiply' }],
   ['gloss', 'lips', 'lips', { blend: 'screen', opacity: 0.7 }],
 ];
@@ -63,14 +68,18 @@ export async function bustRoom(ctx, o = {}) {
 export async function dressBust(rig, who, l, o = {}) {
   await rig.ready;
   const face = {};
-  for (const [key, mask, slot, opt] of FACE) {
-    const spec = BUST.masks[mask];
+  for (const [key, shape, slot, opt] of FACE) {
+    const zone = shape !== 'lips' && zoneBox(shape), spec = zone || BUST.masks[shape];
     if (!spec) continue;
     const layer = new PaintLayer(rig.slots[slot], spec, { res: 0.6, ...opt, cls: `pl-${key}` });
-    layer.setMask(await image(ART + spec.src));
+    layer.setMask(zone ? zoneMask(shape, zone, layer.res) : await image(ART + spec.src));
+    layer.store = opt.store || key;
     face[key] = layer;
-    if (l.face?.[key]) await layer.restore(l.face[key]);
+    if (l.face?.[layer.store]) await layer.restore(l.face[layer.store]);
   }
+  // eyeshadow is on her closed lids: with her eyes open, the eyes themselves cover it (CSS, see .pl-shadow)
+  const eo = BUST.masks.eyesOpen;
+  if (face.shadow && eo) face.shadow.canvas.style.setProperty('--eyes-open', `url("${new URL(ART + eo.src, location.href).href}")`);     // absolute: a url() in a variable resolves against the stylesheet
   if (who.freckles) rig.add('lids', el('div', { class: 'sl-freckles', html: freckles(rig) }));
   const hc = hairOf(l, who).color || who.hairCol;
   await setBrows(rig, l.face?.brows || 'natural', hc);
@@ -100,22 +109,22 @@ export async function setBrows(rig, key, hairCol) {
 }
 const darker = (h) => '#' + [1, 3, 5].map((i) => Math.round(parseInt(h.slice(i, i + 2), 16) * 0.72).toString(16).padStart(2, '0')).join('');
 
-/** Her lashes: none, long dark ones, or coloured mascara. */
-export async function setLashes(rig, key) {
+/** Mascara colours, for the lashes drawn in LASH_INK (salon-svg/bust/lashes.svg). */
+const LASH = { black: '#3a1a0e', pink: '#ff5fae', blue: '#3f7fe8', purple: '#8f55e0' }, LASH_INK = '#2b1a14';
+
+/** Her lashes: her own ('none'), or mascara: new, longer lashes in a colour, with her own hidden under a patch of skin. */
+export function setLashes(rig, key) {
   rig.lashNode?.remove();
   rig.lashNode = null;
   rig.lashKey = key;
-  if (!key || key === 'none' || !BUST.lashes) return;
-  const spec = BUST.lashes, pic = await image(ART + spec.src);
-  const col = { black: null, pink: '#ff5fae', blue: '#3f7fe8', purple: '#8f55e0' }[key];
-  const src = col ? tinted(pic, col, { key: `lash-${key}` }) : pic;
-  const node = document.createElement('canvas');
-  node.width = src.width || src.naturalWidth; node.height = src.height || src.naturalHeight;
-  node.getContext('2d').drawImage(src, 0, 0);
-  node.className = 'sl-layer sl-lashes';
-  Object.assign(node.style, { left: `${spec.x}px`, top: `${spec.y}px`, width: `${spec.w}px`, height: `${spec.h}px` });
-  rig.slots.brows.append(node);
-  rig.lashNode = node;
+  const s = BUST.lashes;
+  if (LASH[key] && s) {
+    rig.lashNode = rig.add('brows', el('img', {
+      class: 'sl-layer sl-lashes', src: url(s.src, { [LASH_INK]: LASH[key] }), alt: '', draggable: 'false',
+      style: { left: `${s.x}px`, top: `${s.y}px`, width: `${s.w}px`, height: `${s.h}px` },
+    }));
+  }
+  return rig.lashCover(!!rig.lashNode);
 }
 
 /** A sticker or accessory saved as {key, x, y, s, r} put back on her. */
@@ -138,7 +147,7 @@ function freckles(rig) {
 /** Snapshots of her face paint, for the look. */
 export function faceSave(face, keys = Object.keys(face)) {
   const out = {};
-  for (const k of keys) if (face[k]) out[k] = face[k].cover > 0.01 || face[k].painted ? face[k].snapshot() : null;
+  for (const k of keys) if (face[k]) out[face[k].store || k] = face[k].cover > 0.01 || face[k].painted ? face[k].snapshot() : null;
   return out;
 }
 

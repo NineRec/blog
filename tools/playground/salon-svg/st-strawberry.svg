@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="279" viewBox="0 0 248 279">
+<defs><path id="b" d="M60 68Q140 50 211.4 92.5C213.2 98.9 226.5 112.7 230.2 119.5C233.9 126.3 233.4 126.7 233.5 133.5C233.6 140.3 234.5 150.2 231.1 160.5C227.6 170.8 221 184.4 212.9 195.5C204.8 206.6 194.9 216.8 182.5 226.9C170.1 237 151.2 249.8 138.5 256.2C125.8 262.6 116.3 264.8 106.5 265.5C96.7 266.2 86.5 262.9 79.5 260.2C72.5 257.5 69.2 253.8 64.5 249.5C59.8 245.2 55.8 240.8 51.1 234.5C46.4 228.2 40.6 219.7 36.2 211.5C31.8 203.3 28.1 195.2 24.8 185.5C21.5 175.8 17.9 162.8 16.2 153.5C14.5 144.2 14.1 137 14.5 129.5C14.9 122 16.1 115.3 18.5 108.5C20.9 101.7 24.7 94.1 29.1 88.5C33.4 82.9 39.4 78.2 44.5 74.8C49.6 71.4 56 69 60 68Z"/>
+<g id="l"><ellipse cx="149.5" cy="42" rx="18" ry="27.5" transform="rotate(5 149.5 42)"/><ellipse cx="93" cy="51" rx="30.5" ry="15.5" transform="rotate(18 93 51)"/><ellipse cx="190" cy="72" rx="30" ry="16" transform="rotate(8 190 72)"/><ellipse cx="112" cy="92" rx="26.5" ry="15" transform="rotate(-40 112 92)"/><ellipse cx="162" cy="98" rx="27.5" ry="15.5" transform="rotate(55 162 98)"/><circle cx="140" cy="75" r="19.5"/></g>
+<clipPath id="c"><use href="#b"/></clipPath></defs>
+<g stroke-linejoin="round">
+<g stroke="#ebe3e3" stroke-width="28"><use href="#b"/><use href="#l" stroke-width="33"/></g>
+<g stroke="#fffafa" fill="#fffafa" stroke-width="26"><use href="#b"/><use href="#l" stroke-width="31"/></g>
+<use href="#b" fill="#e63b37"/>
+<g clip-path="url(#c)"><use href="#b" fill="#fa5249" transform="translate(-8 -10)"/></g>
+<path d="M31 122C30 100 46 83 68 82 75 82 75 93 67 95 54 99 46 108 43 120 41 130 31 130 31 122Z" fill="#ffb9b3"/>
+<g fill="#fedc80"><ellipse cx="80" cy="134" rx="8" ry="13" transform="rotate(9 80 134)"/><ellipse cx="141.2" cy="149" rx="8" ry="13" transform="rotate(10 141.2 149)"/><ellipse cx="194.6" cy="151.7" rx="8" ry="13" transform="rotate(10 194.6 151.7)"/><ellipse cx="55.5" cy="173.4" rx="8" ry="13" transform="rotate(-3 55.5 173.4)"/><ellipse cx="106.2" cy="181.6" rx="8" ry="13" transform="rotate(9 106.2 181.6)"/><ellipse cx="162.8" cy="195.3" rx="8" ry="13" transform="rotate(22 162.8 195.3)"/><ellipse cx="78" cy="217.7" rx="8" ry="13"/><ellipse cx="122.9" cy="227.8" rx="8" ry="13" transform="rotate(24 122.9 227.8)"/></g>
+<use href="#b" fill="none" stroke="#b91c1c" stroke-width="8"/>
+<use href="#l" stroke="#44811f" stroke-width="13"/>
+<use href="#l" fill="#66ab36"/>
+<g fill="#7bc347"><ellipse cx="149.5" cy="40" rx="13" ry="23" transform="rotate(5 149.5 40)"/><ellipse cx="94" cy="48" rx="26" ry="11" transform="rotate(18 94 48)"/><ellipse cx="190" cy="69" rx="26" ry="11" transform="rotate(8 190 69)"/><ellipse cx="111" cy="90" rx="22" ry="10.5" transform="rotate(-40 111 90)"/><ellipse cx="160" cy="98" rx="23" ry="11" transform="rotate(55 160 98)"/><circle cx="140" cy="75" r="19"/></g>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="225" height="240" viewBox="-6 -4 225 240">
+<defs><clipPath id="zl"><rect x="-9999" y="-9999" width="10192.0" height="19998"/></clipPath><clipPath id="zr"><rect x="193.0" y="-9999" width="9999" height="19998"/></clipPath><symbol id="zp" overflow="visible">
+<defs>
+<clipPath id="u"><path id="p" d="M27 32C30 25 38 23 46 24H110C118 23 126 25 130 32C133 50 136 66 141 84C144 94 146 102 146 110V122H4V110C4 102 6 94 10 84C17 66 23 50 27 32Z"/></clipPath>
+<clipPath id="c"><path id="s" d="M3 106C25 128 125 128 147 106C149 110 150 116 150 124C150 140 138 147 120 150C100 153 50 153 30 150C12 147 0 140 0 124C0 116 1 110 3 106Z"/></clipPath>
+<g id="L" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M25 44C19 26 25 17 33 17C40 17 44 25 44 32Z" fill="#9a66da" stroke="#6f44a8"/>
+<g clip-path="url(#u)">
+<path fill="#f2556b" d="M0 0h150v46H0z"/><path fill="#f88d2f" d="M0 46h150v16H0z"/><path fill="#ffd23e" d="M0 62h150v15H0z"/><path fill="#6fd36e" d="M0 77h150v13H0z"/><path fill="#45aaf3" d="M0 90h150v11H0z"/><path fill="#9a5bdb" d="M0 101h150v30H0z"/>
+</g>
+<use href="#p" fill="none" stroke="#8c5fb0"/>
+<path d="M44 42V20C44 6 56 2 78 2C100 2 112 6 112 20V42Z" fill="#f47aa8" stroke="#c23e7c"/>
+<path d="M50 13C54 7 60 6 66 6H90C96 6 102 7 106 13C96 11 60 11 50 13Z" fill="#fdd0e4"/>
+<path d="M20 120C22 96 46 78 75 78C104 78 128 96 130 120Z" fill="#f7699f" stroke="#c23e7c"/>
+<path d="M30 104C38 90 56 83 75 83C88 83 99 86 108 92C90 89 56 91 30 104Z" fill="#fcb3d1"/>
+<path d="M45 34L106 57M107 34L47 57M46 58L106 78M106 58L46 78" stroke="#9b86c0" stroke-width="10" fill="none"/>
+<path d="M45 34L106 57M107 34L47 57M46 58L106 78M106 58L46 78" stroke="#f4f0fa" stroke-width="7" fill="none"/>
+<use href="#s" fill="#f6eff7"/>
+<path d="M0 136C30 146 120 146 150 136V160H0Z" fill="#e2d1ec" clip-path="url(#c)"/>
+<use href="#s" fill="none" stroke="#8c5fb0"/>
+</g>
+</defs>
+<g fill="#000" opacity=".08"><ellipse cx="75" cy="153" rx="68" ry="5"/><ellipse cx="311" cy="153" rx="68" ry="5"/></g>
+<use href="#L"/>
+<use href="#L" transform="matrix(-1 0 0 1 386 0)"/>
+</symbol></defs>
+<use href="#zp" clip-path="url(#zl)"/>
+<g transform="translate(-171.9 75.4)"><use href="#zp" clip-path="url(#zr)"/></g>
+</svg>

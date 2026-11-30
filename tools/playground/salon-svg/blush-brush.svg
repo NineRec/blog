@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="278" height="336" viewBox="0 0 278 336">
+<defs>
+<linearGradient id="h" x1="-28.5" x2="31.5" gradientUnits="userSpaceOnUse"><stop offset=".1" stop-color="#fc87be"/><stop offset=".13" stop-color="#fdd5ee"/><stop offset=".27" stop-color="#fdd5ee"/><stop offset=".3" stop-color="#fd86ba"/><stop offset=".72" stop-color="#fd86ba"/><stop offset=".75" stop-color="#f7689f"/></linearGradient>
+<linearGradient id="g" x1="-38.5" x2="38.5" gradientUnits="userSpaceOnUse"><stop offset=".1" stop-color="#f7c269"/><stop offset=".13" stop-color="#fdf1bb"/><stop offset=".33" stop-color="#fdf1bb"/><stop offset=".36" stop-color="#fcc555"/><stop offset=".68" stop-color="#fcc555"/><stop offset=".71" stop-color="#eb9d38"/><stop offset=".86" stop-color="#eb9d38"/><stop offset=".89" stop-color="#f9c358"/></linearGradient>
+<linearGradient id="s" x1="0" x2="0" y1="-60" y2="-15" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ac2e53"/><stop offset="1" stop-color="#ad6c54"/></linearGradient>
+<linearGradient id="p" x1="-96" x2="96" gradientUnits="userSpaceOnUse"><stop offset=".7" stop-color="#fb98ac"/><stop offset=".9" stop-color="#f4889b"/></linearGradient>
+<clipPath id="k"><path id="b" d="M-38.5 10L-88-48Q-100.5-69.5-87-89Q-87.3-108.8-70.5-113.5Q-59.8-131.8-38-135Q-8.8-151.5 19.5-142Q41.3-146 58-130Q81.5-122.5 87-101Q102-75.5 85-48L38.5 10Z"/></clipPath>
+</defs>
+<g transform="translate(144.1 138.3) rotate(35.2)" stroke-width="3.5" stroke-linejoin="round">
+<use href="#b" fill="url(#p)"/>
+<path d="M-42 14 -74 -14 -68 -8 -87 -29 -63 -23 -77 -46 -55 -37 -64 -63 -43 -49 -44 -71 -28 -56 -26 -84 -11 -60 -4 -85 5 -61 17 -80 22 -58 36 -72 38 -52 58 -69 50 -40 70 -50 59 -27 80 -33 65 -12 70 -15 42 14Z" fill="#fdd8c1" clip-path="url(#k)"/>
+<use href="#b" fill="none" stroke="url(#s)"/>
+<path d="M-28.5 86V170C-28.5 200-25 227 1.5 227C28 227 31.5 200 31.5 170V86Z" fill="url(#h)" stroke="#a92d64"/>
+<path d="M-38.5 10Q0-2 38.5 10L31 86Q0 80-30 86Z" fill="url(#g)" stroke="#8f4a14"/>
+</g>
+</svg>

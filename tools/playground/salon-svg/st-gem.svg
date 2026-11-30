@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="289" height="240" viewBox="0 0 289 240">
+<defs><path id="q" d="M145.5 13.9 185.5 14.5 219.5 19.3 233.5 30.5 258.5 56.5 274.5 79.5 272.1 89.5 242.5 126.5 173.5 201.5 152.5 222.5 146.5 225.5 134.5 218.5 60.5 142.5 29.5 107.5 14.5 85.5 15.9 78.5 29.5 60.5 55.5 33.5 71.5 20.3 90.5 16.5Z"/>
+<clipPath id="c"><use href="#q"/></clipPath></defs>
+<g stroke-linejoin="round">
+<use href="#q" stroke="#dde6ec" stroke-width="27"/>
+<use href="#q" stroke="#fbfdff" stroke-width="25"/>
+</g>
+<g clip-path="url(#c)">
+<use href="#q" fill="#65cffb"/>
+<path d="M24.6 0H275L185 33 100 35Z" fill="#77d7fb"/>
+<path d="M24.6 0 100 35 75 90 0 81Z" fill="#a3e9fa"/>
+<path d="M100 35 185 33 210 91 75 90Z" fill="#8adff9"/>
+<path d="M0 81 75 90 145 222 0 240Z" fill="#40bdf9"/>
+<path d="M75 90 105 93 145 222Z" fill="#7edcfc"/>
+<path d="M210 91 290 76V240H136Z" fill="#2cb0f7"/>
+</g>
+<use href="#q" fill="none" stroke="#0a7bd2" stroke-width="8" stroke-linejoin="round"/>
+<path d="M192 36Q197 67 228 73 197 79 192 115 187 79 155 73 187 67 192 36Z" fill="#fff"/>
+</svg>

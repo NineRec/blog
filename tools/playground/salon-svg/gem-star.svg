@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="335" height="314" viewBox="0 0 335 314">
+<defs><clipPath id="c"><path id="s" d="M147.3 24Q168.2-8.4 188.9 24.1L230.5 89.3 303.7 107.9Q344.4 118.2 316.5 149.7L266.5 208 275.9 277.9Q282.1 319.4 243.9 302L167 268 91.5 302.1Q53.6 319.9 59.2 278.4L68.9 204 21.2 152.6Q-10.1 119.1 34.3 107.6L105.5 89.1Z"/></clipPath></defs>
+<g clip-path="url(#c)">
+<path d="M168 168 168 -35 96 77Z" fill="#f3f5fd"/>
+<path d="M168 168 168 -35 240 77Z" fill="#b9bede"/>
+<path d="M168 168 371 111 240 77Z" fill="#ebf0fc"/>
+<path d="M168 168 371 111 281 214Z" fill="#b5badb"/>
+<path d="M168 168 299 342 281 214Z" fill="#bcc7e1"/>
+<path d="M168 168 299 342 167 283Z" fill="#e9eef8"/>
+<path d="M168 168 36 343 167 283Z" fill="#bbc1df"/>
+<path d="M168 168 36 343 54 209Z" fill="#e9f0fb"/>
+<path d="M168 168 -37 112 54 209Z" fill="#bcc1e1"/>
+<path d="M168 168 -37 112 96 77Z" fill="#dde2f3"/>
+</g>
+<path d="M27 124Q58 105 106 100 101 112 72 120 42 129 27 124Z" fill="#fbfcff"/>
+<use href="#s" fill="none" stroke="#7385a1" stroke-width="12" stroke-linejoin="round"/>
+</svg>

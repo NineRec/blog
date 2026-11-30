@@ -274,6 +274,111 @@ def hexcol(rgb):
 M = {}
 
 
+# Where her own lashes leave the eyelid (bust units, top to bottom): the lid's edge as it would be without them.
+LASH_CUT = {'L': [(414, 526), (399, 538), (389, 550), (382, 566), (376, 584), (372, 596)],
+            'R': [(838, 527), (853, 540), (861, 550), (867, 566), (872, 584), (876, 596)]}
+
+
+def lash_cover(m2):
+    """Skin over her own lashes: the dark pixels beyond the lid's edge, filled in from the skin round them."""
+    H, W = m2.shape[:2]
+    reg = Image.new('L', (W, H), 0)
+    d = ImageDraw.Draw(reg)
+    d.polygon(LASH_CUT['L'] + [(330, 596), (330, 500), (414, 500)], fill=255)
+    d.polygon(LASH_CUT['R'] + [(920, 596), (920, 500), (838, 500)], fill=255)
+    reg = np.asarray(reg) > 0
+    reg[:505] = False
+    rgb = np.asarray(m2[..., :3], np.float32)
+    lum = rgb.mean(-1)
+    R = reg & ndimage.binary_dilation(lum < 185, iterations=3)
+    # diffusion from the skin only (not from the lid, which would smear brown into the patch)
+    out, known = rgb.copy(), ~R & (lum > 185)
+    out[R] = 0
+    k = np.array([[0, 1, 0], [1, 0, 1], [0, 1, 0]], np.float32)
+    for it in range(600):
+        s = np.stack([ndimage.convolve(out[..., c] * known, k, mode='nearest') for c in range(3)], -1)
+        n = ndimage.convolve(known.astype(np.float32), k, mode='nearest')
+        fill = (R | ~known) & (n > 0) & reg
+        out[fill] = s[fill] / n[fill][:, None]
+        if it < 300:
+            known = known | fill
+    a = np.asarray(Image.fromarray((R * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2)), np.float32)
+    a = np.maximum(a, ndimage.binary_erosion(R) * 255.0)
+    return np.dstack([out, a])          # a plain array: save() must not take the colours from m2's upscale
+
+
+# Where makeup goes (bust units), outlined with a dashed line while it is being put on. Eyeshadow goes on the
+# closed lid (she shuts her eyes for it): from under the brow down to the line of her shut lashes, a little wider at
+# the outer corner; with her eyes open it shows as the band above them (mask eyesOpen). Blush: a soft oval on each
+# cheek. Lips: the lip mask, outlined a few px outside.
+LIDS = 'M548 604C553 556 528 486 468 482C414 479 374 508 359 556C352 580 354 600 368 606C402 613 432 637 470 638C505 638 532 624 548 604Z'
+CHEEKS = [[434, 730, 76, 47], [816, 730, 76, 47]]
+
+
+def mirror_path(d, axis):
+    """An absolute path (M/C/Z only) mirrored left-right round x = axis / 2."""
+    import re
+    out, xs = [], True
+    for t in re.findall(r'[A-Za-z]|-?[\d.]+', d):
+        if t.isalpha():
+            out.append(t); xs = True
+            continue
+        out.append(f'{axis - float(t):g}' if xs else t)
+        xs = not xs
+    return ' '.join(out)
+
+
+def smooth_loop(p):
+    """A closed Catmull-Rom curve through points, as cubic Béziers."""
+    d = f'M{p[0][0]:.0f} {p[0][1]:.0f}'
+    for i in range(len(p)):
+        p0, p1, p2, p3 = p[i - 1], p[i], p[(i + 1) % len(p)], p[(i + 2) % len(p)]
+        d += f'C{p1[0] + (p2[0] - p0[0]) / 6:.0f} {p1[1] + (p2[1] - p0[1]) / 6:.0f} {p2[0] - (p3[0] - p1[0]) / 6:.0f} {p2[1] - (p3[1] - p1[1]) / 6:.0f} {p2[0]:.0f} {p2[1]:.0f}'
+    return d + 'Z'
+
+
+def lips_outline(lips, pad=4, n=16):
+    """The lip mask's edge, `pad` px outside, as a smooth loop (the mask is star-shaped round its middle)."""
+    import math
+    ys, xs = np.nonzero(lips)
+    cy, cx = ys.mean(), xs.mean()
+    pts = []
+    for k in range(n):
+        a, r = 2 * math.pi * k / n, 0
+        while True:
+            x, y = int(cx + math.cos(a) * (r + 1)), int(cy + math.sin(a) * (r + 1))
+            if not (0 <= y < lips.shape[0] and 0 <= x < lips.shape[1]) or not lips[y, x]:
+                break
+            r += 1
+        pts.append((cx + math.cos(a) * (r + pad), cy + math.sin(a) * (r + pad)))
+    return smooth_loop(pts)
+
+
+def eyes_open(m2, box):
+    """See-through where her open eyes are and below their top edge (whites, irises, lid line, flicks), opaque above, over `box`."""
+    rgb = np.asarray(m2[..., :3], np.float32)
+    lum = rgb.mean(-1)
+    x, y, w, h = box
+    eye = np.zeros(lum.shape, bool)
+    for xa, xb in ((330, 590), (660, 920)):
+        sub = np.zeros(lum.shape, bool)
+        sub[490:720, xa:xb] = True
+        e = sub & ((lum < 170) | ((lum > 215) & (np.ptp(rgb, -1) < 45)))
+        e = ndimage.binary_fill_holes(ndimage.binary_closing(e, iterations=3))
+        lab, n = ndimage.label(e)
+        if n:
+            e = lab == np.argmax(ndimage.sum(e, lab, range(1, n + 1))) + 1
+        eye |= e
+    # everything under the top of her open eye goes too, so no lid paint peeks out beside it or under its flicks
+    eye = np.maximum.accumulate(ndimage.binary_dilation(eye, iterations=1), axis=0)
+    a = (~eye).astype(np.float32) * 255
+    a = np.asarray(Image.fromarray(a.astype(np.uint8)).filter(ImageFilter.GaussianBlur(1)), np.float32)[y:y + h, x:x + w]
+    out = np.dstack([np.full((h, w, 3), 255, np.float32), a])
+    im = Image.fromarray(out.astype(np.uint8), 'RGBA')
+    im.save(OUT / 'mask-eyes-open.webp', 'WEBP', lossless=True)
+    return {'src': 'mask-eyes-open.webp', 'x': x, 'y': y, 'w': w, 'h': h}
+
+
 def bust():
     if not have('master/m1.png', 'master/m2.png'):
         return
@@ -306,19 +411,22 @@ def bust():
         if mm.sum() > 200:
             mouth_name = {'happy': 'laugh', 'wide': 'o', 'squint': 'ew'}.get(name, name)
             B['mouth'][mouth_name] = save(layer_from(e, mm, 2.5), f'bust-mouth-{mouth_name}.webp')
-    if have('face/lashes.png'):
-        la = clean(load('face/lashes.png'))
-        B['lashes'] = save(layer_from(la, diff_mask(m1, la, box=(0, eye_top - 40, m1.shape[1], mouth_top), grow=2)), 'bust-lashes.webp')
+    # her own lashes (two flicks at each eye's outer corner) under a patch of skin, for when mascara gives her new
+    # ones (salon-svg/bust/lashes.svg): without it both pairs show, side by side
+    B['lashCover'] = save(lash_cover(m2), 'bust-lash-cover.webp', check=False)
     if have('face/headband.png'):
         hb = clean(load('face/headband.png'))
         B['headband'] = save(layer_from(hb, diff_mask(m1, hb, grow=3)), 'bust-headband.webp')
     B['masks'] = {}
     if lips is not None:
         B['masks']['lips'] = mask_img(lips, 'mask-lips.webp')
+    B['zones'] = {'lids': {'d': LIDS + mirror_path(LIDS, 1250), 'box': [350, 476, 550, 168]}, 'cheeks': {'ovals': CHEEKS}}
+    if lips is not None:
+        B['zones']['lips'] = {'d': lips_outline(lips)}
+    B['masks']['eyesOpen'] = eyes_open(m2, B['zones']['lids']['box'])
     lids = None
     if have('face/lid-mask.png'):
-        lids = green(load('face/lid-mask.png'))
-        B['masks']['lids'] = mask_img(ndimage.binary_closing(lids, iterations=8), 'mask-lids.webp', blur=7)
+        lids = green(load('face/lid-mask.png'))     # only for where the lids are (anchors): the zones say where makeup goes
     # the face: skin-coloured pixels of the head above the jaw (for face masks, dirt, cream)
     al = m2[..., 3] > 200
     rgb = m2[..., :3]
@@ -1140,20 +1248,51 @@ def local_props():
 
 def vector_props():
     """
-    Props drawn as SVG (tools/playground/salon-svg/<name>.svg) take the place of the painted picture of the same
-    name: sharp at any size and a third of the bytes. The box keeps the painted one's height, so nothing moves.
+    Pictures drawn as SVG (tools/playground/salon-svg/) take the place of the painted ones. They are not files of
+    their own but one module, js/salon/vectors.js (ui.js serves each as a blob URL): one request instead of a hundred
+    small ones, gzipped together (they share most of their words), there as soon as the code is (no picture popping
+    in late), and recolourable (mascara).
+      salon-svg/<name>.svg       a prop, PROPS[name]; the box keeps the painted one's height, so nothing moves
+      salon-svg/wear/<key>.svg   worn by the doll, BODY.wear[key], drawn in the painted one's box (body units)
+      salon-svg/bust/<key>.svg   a layer of the bust, BUST[key]; its viewBox is where it goes (bust units)
     """
     import re
-    for f in sorted((ROOT / 'tools/playground/salon-svg').glob('*.svg')):
-        name, svg = f.stem, re.sub(r'>\s+<', '><', f.read_text()).strip()
-        vw, vh = (float(v) for v in re.search(r'viewBox="[-\d.]+ [-\d.]+ ([\d.]+) ([\d.]+)"', svg).groups())
-        old = M['PROPS'].get(name, {})
-        h = old.get('h') or round(vh)
-        (OUT / f'p-{name}.svg').write_text(svg)
+    V = {}
+    for f in OUT.glob('*.svg'):             # from before the module
+        f.unlink()
+
+    def read(f):
+        svg = re.sub(r'>\s+<', '><', f.read_text()).strip()
+        return svg, [float(v) for v in re.search(r'viewBox="([-\d.]+) ([-\d.]+) ([\d.]+) ([\d.]+)"', svg).groups()]
+
+    def drop(stem):
         for ext in ('webp', 'avif'):
-            (OUT / f'p-{name}.{ext}').unlink(missing_ok=True)
-        AVIF.discard(f'p-{name}.webp')
+            (OUT / f'{stem}.{ext}').unlink(missing_ok=True)
+        AVIF.discard(f'{stem}.webp')
+
+    SVG = ROOT / 'tools/playground/salon-svg'
+    for f in sorted(SVG.glob('*.svg')):
+        name, (svg, (_, _, vw, vh)) = f.stem, read(f)
+        h = M['PROPS'].get(name, {}).get('h') or round(vh)
+        V[f'p-{name}.svg'] = svg
+        drop(f'p-{name}')
         M['PROPS'][name] = {'src': f'p-{name}.svg', 'w': round(h * vw / vh), 'h': h}
+    for f in sorted((SVG / 'wear').glob('*.svg')):
+        # the viewBox is in the painted one's box: an origin of -4 reaches 4 units further left (to cover a toe)
+        key, (svg, (vx, vy, vw, vh)) = f.stem, read(f)
+        spec = M['BODY']['wear'][key]
+        V[f'wear-{key}.svg'] = svg
+        drop(f'wear-{key}')
+        spec.update(src=f'wear-{key}.svg', x=round(spec['x'] + vx), y=round(spec['y'] + vy), w=round(vw), h=round(vh), skin=False)
+    for f in sorted((SVG / 'bust').glob('*.svg')):
+        key, (svg, (x, y, vw, vh)) = f.stem, read(f)
+        V[f'bust-{key}.svg'] = svg
+        drop(f'bust-{key}')
+        M['BUST'][key] = {'src': f'bust-{key}.svg', 'x': round(x), 'y': round(y), 'w': round(vw), 'h': round(vh)}
+    (ROOT / 'static/kids-playground/js/salon/vectors.js').write_text(
+        '// Generated by tools/playground/salon-build.py from tools/playground/salon-svg/ — do not edit by hand.\n'
+        f'export default {json.dumps(V, separators=(",", ":"), ensure_ascii=False)};\n')
+    print(f'{len(V)} SVG pictures in vectors.js, {sum(len(v) for v in V.values()) / 1e3:.0f} KB')
 
 
 def backgrounds():

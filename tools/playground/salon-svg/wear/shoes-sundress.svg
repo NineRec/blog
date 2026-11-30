@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="389" height="88" viewBox="0 0 389 88">
+<defs>
+<clipPath id="c"><path id="r" fill-rule="evenodd" clip-rule="evenodd" d="M3 46C3 32 9 20 20 13C34 5 54 3 72 3C96 3 120 6 132 14C137 18 139 28 139 40C139 56 136 66 128 72C114 81 92 83 70 83C46 83 22 81 12 72C5 66 3 58 3 46ZM9 48V36C12 24 36 17 70 17C100 17 122 20 130 30V54C130 58 128 62 126 65.5Q118 74 108 73.4Q98 73 92 69.2Q86 73.4 76 72.4Q71 71.5 68 68.8Q64 72 56 71.2Q50 70.4 46 67Q40 68.6 32 67Q20 63 12 58Q8 54 9 48Z"/></clipPath>
+<g id="L" fill="none" stroke="#ae9592" stroke-width="2" stroke-linejoin="round">
+<use href="#r" fill="#fbf9f6" stroke="none"/>
+<path d="M0 66C20 80 120 82 145 64V90H0Z" fill="#ebe0e3" stroke="none" clip-path="url(#c)"/>
+<path d="M9 50V36C12 24 36 17 70 17C100 17 122 20 130 30V56"/>
+<path d="M3 46C3 32 9 20 20 13C34 5 54 3 72 3C96 3 120 6 132 14C137 18 139 28 139 40C139 56 136 66 128 72C114 81 92 83 70 83C46 83 22 81 12 72C5 66 3 58 3 46Z"/>
+</g>
+</defs>
+<use href="#L"/>
+<use href="#L" transform="matrix(-1 0 0 1 388 0)"/>
+</svg>

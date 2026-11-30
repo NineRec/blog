@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="197" height="360" viewBox="0 0 197 360">
+<defs>
+<linearGradient id="c"><stop offset=".12" stop-color="#e9e9ef"/><stop offset=".17" stop-color="#fdfdfe"/><stop offset=".3" stop-color="#fdfdfe"/><stop offset=".35" stop-color="#ececf0"/><stop offset=".76" stop-color="#ececf0"/><stop offset=".79" stop-color="#d6d5e1"/></linearGradient>
+<clipPath id="k"><path id="v" d="M42 170H155C173 173 181.5 188 181.5 212V312C181.5 324 176 330 164 330H33C21 330 15.5 324 15.5 312V212C15.5 188 24 173 42 170Z"/></clipPath>
+</defs>
+<g fill="#dce0eb"><path id="b" d="M45 163H152C180 165 194.5 185 194.5 212L191.5 315C191 342 176 356.5 130 356.5H67C21 356.5 6 342 5.5 315L2.5 212C2.5 185 17 165 45 163Z"/></g>
+<use href="#v" fill="#eef0f6"/>
+<g clip-path="url(#k)">
+<path d="M0 221H197V340H0Z" fill="#d1d6e5"/>
+<ellipse cx="98.5" cy="221" rx="83" ry="10" fill="#e3e7f2" stroke="#f8faff" stroke-width="2.5"/>
+<path d="M24 212C24 204 37 204 37 212V294C37 302 24 302 24 294Z" fill="#f6f8fd"/>
+</g>
+<g stroke-width="2.5" stroke-linejoin="round">
+<rect x="88.5" y="160" width="22" height="108" fill="#e3e7f0" stroke="#8d95ab"/>
+<path d="M89 267H110L120 312Q99 322 78 312Z" fill="#9fa9c1" stroke="#8590a8"/>
+<use href="#v" fill="none" stroke="#a7afc3" stroke-width="2"/>
+<use href="#b" fill="none" stroke="#8592ad" stroke-width="3"/>
+<path d="M48.5 22C50 8 70 2 98 2S146 8 147.5 22L156 160C156 168 130 172.5 98 172.5S39.5 168 39.5 160Z" fill="url(#c)" stroke="#9391ad" stroke-width="3"/>
+</g>
+</svg>

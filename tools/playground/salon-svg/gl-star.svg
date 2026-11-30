@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="164" viewBox="0 0 320 164">
+<defs>
+<path id="p" d="M88.5 14 108 55 145 62 121 102.3 125 148 79.4 130 34 146 40 102.3 13 63 54 51.5Z"/>
+<path id="l" d="M86 33 103.9 65.3 135 71 108.7 98.5 115.5 135 80 114.3 44 134 53.2 100 28 71 64.6 65.4Z"/>
+<mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="320" height="164"><rect width="320" height="164" fill="#fff"/><use href="#l" stroke="#000" stroke-width="14" stroke-linejoin="round"/></mask>
+</defs>
+<rect x="140" y="68.5" width="40" height="22" fill="#fcd725" stroke="#b25c00" stroke-width="4.5"/>
+<g id="h" stroke-linejoin="round">
+<g mask="url(#m)">
+<use href="#p" fill="#b25c00" stroke="#b25c00" stroke-width="28.0"/>
+<use href="#p" x="1.5" y="1.5" fill="#f2b218" stroke="#f2b218" stroke-width="19.0"/>
+<use href="#p" x="-1" y="-1" fill="#fcd725" stroke="#fcd725" stroke-width="17.0"/>
+<path d="M60 52C66 36 74 22 82 10C78 22 72 38 68 54Z" fill="#fff07a"/>
+</g>
+<g opacity=".86"><use href="#l" fill="#733a6e" stroke="#733a6e" stroke-width="14"/><use href="#l" fill="#9e58ab" stroke="#9e58ab" stroke-width="8"/>
+<ellipse cx="55" cy="74" rx="14" ry="6" fill="#deb3e3" transform="rotate(-20 55 74)"/></g>
+</g>
+<use href="#h" transform="matrix(-1 0 0 1 320 0)"/>
+</svg>

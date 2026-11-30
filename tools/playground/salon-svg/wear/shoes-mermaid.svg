@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="391" height="159" viewBox="0 0 391 159">
+<defs>
+<clipPath id="c"><path id="o" d="M3 104C1 132 28 147 70 147C112 147 141 132 139 104C132 88 122 80 108 78C88 74 60 74 40 80C24 84 12 90 3 104Z"/></clipPath>
+<clipPath id="e"><path id="v" d="M3 104C2 84 20 62 46 57H112C130 62 140 80 139 104C132 92 122 86 108 84C88 80 60 80 40 86C24 90 12 96 3 104Z"/></clipPath>
+<mask id="m"><path d="M0 0H140V160H0Z" fill="#fff"/><path id="f" d="M27.1 72.5 130.7 72.2 133.5 84.9 134.5 99.9 133.2 107.8 132.9 117.2 130.1 126.2 126.2 131.9 121.7 135.2 116.6 137.5 109.6 138.5 100 137.4 93.7 134.4 87.4 137.5 83 138.2 75.3 137.2 69.6 133.9 63.2 136.2 55.3 136.2 50.9 135 46.7 131.9 42.6 132.9 34.8 132.7 30.8 131.2 26 127.1 20.3 127 15.7 125.5 11.3 122.2 8.1 116.5 7 110.1 7.8 103.6 10.6 95.8 21.8 80.9Z"/></mask>
+<g id="s" stroke="#0a7576" stroke-width="3" stroke-linejoin="round">
+<g mask="url(#m)">
+<use href="#o" fill="#0c908d" transform="translate(0 6)"/>
+<use href="#o" fill="#14c3c1"/>
+</g>
+<use href="#f" fill="none" stroke-width="2" clip-path="url(#c)"/>
+<use href="#o" fill="none"/>
+<use href="#v" fill="#14c3c1"/>
+<g fill="#7de6dc" stroke="none" clip-path="url(#e)"><path d="M0 60C40 52 100 52 140 60V74C100 64 40 64 0 74Z"/><ellipse cx="12" cy="94" rx="4" ry="9" transform="rotate(30 12 94)"/></g>
+<use href="#v" fill="none"/>
+<path d="M38 7Q80 30 123 7A4.5 4.5 0 0 1 129 11L128 26A4.5 4.5 0 0 1 122 30Q80 52 39 30A4.5 4.5 0 0 1 33 26L32 11A4.5 4.5 0 0 1 38 7Z" fill="#14c3c1"/>
+<g fill="#eee2ee" stroke-width="2.5"><circle cx="49" cy="68" r="7"/><circle cx="111" cy="68" r="7"/></g>
+<path d="M70 84L59 72A6 6 0 0 1 58 60A8.5 8.5 0 0 1 67 46A7 7 0 0 1 80 41A7 7 0 0 1 93 46A8.5 8.5 0 0 1 102 60A6 6 0 0 1 101 72L90 84Z" fill="#f6e9d2" stroke="#d87a53" stroke-width="2.5"/>
+<path d="M80 80V46M80 80L68 50M80 80L92 50M80 80L63 62M80 80L97 62" fill="none" stroke="#ecb57e" stroke-width="2"/>
+<rect x="71" y="77" width="18" height="8" rx="4" fill="#f6e9d2" stroke="#d87a53" stroke-width="2.5"/>
+</g>
+</defs>
+<use href="#s"/><use href="#s" transform="matrix(-1 0 0 1 390 0)"/>
+</svg>

@@ -1,11 +1,13 @@
-// 化妆间 — free makeup on the customer: eyebrow shapes, eyeshadow (she closes her eyes while it goes on),
-// lashes, coloured lenses, blush, lipstick and gloss, face stickers, and a cotton pad that wipes it off.
+// 化妆间 — free makeup on the customer: eyebrow shapes, eyeshadow (she keeps her eyes shut while it goes on),
+// lashes, coloured lenses, blush, lipstick and gloss, face stickers, and a cotton pad that wipes it off. A dashed
+// outline shows where the makeup of the open tab goes (her lids, her cheeks, her lips).
 import { el, rand, pick, anim } from '../core.js';
 import { spray } from './salonkit.js';
 import { PROPS, BUST } from '../salon/manifest.js';
 import { Shelf, img } from '../salon/ui.js';
 import { bustRoom, prop, finishButton, faceSave, placeOn, setBrows, setLashes, SHELF_W, products, productArt } from '../salon/room.js';
 import { hairOf } from '../salon/look.js';
+import { showZone } from '../salon/zones.js';
 
 const SHADOW = [['pink', '#ff8fc8'], ['purple', '#b48cff'], ['blue', '#7fb8ff'], ['mint', '#7fe0c0'], ['gold', '#f5c64a'], ['peach', '#ffad8a'], ['brown', '#b07a5a'], ['silver', '#d8dbe8'],
   ['sunset', ['#ffb347', '#ff6fa8']], ['ocean', ['#7fe0c0', '#4c7dff']], ['rainbow', 'rainbow'], ['stars', '#f5c64a', 'glitter']];
@@ -34,7 +36,9 @@ export default {
     const onFace = (p) => { const q = rig.local(p); return q.x > F[0] && q.x < F[2] && q.y > F[1] - 40 && q.y < F[3]; };
     const stickers = [...rig.slots.face.querySelectorAll('.sl-stuck')].filter((n) => n.save);
     let lens = look.face?.lens || null;
-    const praise = () => { if (Math.random() < 0.5) ctx.say(pick(['mk-pretty', 'mk-lovely'])); rig.mood('love', 900); ctx.sfx('sparkle'); };
+    let tab = null;
+    // her eyes stay shut while her lids are being painted: no beaming then
+    const praise = () => { if (Math.random() < 0.5) ctx.say(pick(['mk-pretty', 'mk-lovely'])); if (tab !== 'shadow') rig.mood('love', 900); ctx.sfx('sparkle'); };
 
     let shelf = null;
     const pics = await products(['pr-shadow-pot', 'pr-shadow-wand', 'pr-blush-brush', 'pr-lipstick', 'pr-gloss', 'pr-mascara', 'blush']);
@@ -69,8 +73,6 @@ export default {
         return col;
       }, { r: 34, alpha: 0.45, soft: 0.6, full: 0.7, sparkle: false }), {
         size: 150, tip: [-20, -62],
-        start: () => { rig.blinking = false; rig.mood('shut'); },
-        end: () => ctx.after(350, () => { rig.mood('idle'); rig.blinking = true; }),
       }),
       lashes: () => shelf.setItems(LASHES.map((k) => ({ key: k, art: k === 'none' ? `<span class="sl-none"></span>` : P('pr-mascara', { black: '#2a2430', pink: '#ff5fae', blue: '#3f7fe8', purple: '#8f55e0' }[k], '', 'mascara') })), {
         on: rig.lashKey || 'none',
@@ -118,14 +120,24 @@ export default {
     shelf = new Shelf(ctx, {
       color: '#ffc94d', width: SHELF_W,
       tabs: TABS.map(([key, icon, voice]) => ({ key, art: icon ? prop(PROPS[TAB_ART[key]] ? TAB_ART[key] : icon) : `<span class="sl-eye-chip" style="--c:#2f78d6"></span>`, label: voice })),
-      onTab: (key) => { ctx.say(TABS.find((t) => t[0] === key)[2]); open[key](); },
+      onTab: (key) => { ctx.say(TABS.find((t) => t[0] === key)[2]); enter(key); open[key](); },
     });
+    /** A tab opens: outline where its makeup goes; for eyeshadow she shuts her eyes (and opens them after). */
+    let zoneOff = () => {};
+    const ZONE = { shadow: 'lids', blush: 'cheeks', lips: 'lips' };
+    function enter(key) {
+      zoneOff();
+      zoneOff = ZONE[key] ? showZone(rig, ZONE[key]) : () => {};
+      if (key === 'shadow') { rig.blinking = false; rig.settle('shut'); } else if (tab === 'shadow') { rig.settle('idle'); rig.blinking = true; rig.mood('surprise', 500); }
+      tab = key;
+    }
     shelf.open('shadow', true);
+    enter('shadow');
     open.shadow();
     window.__salon.open = (k) => shelf.open(k);
     finishButton(ctx, rig, 'makeup', () => ({
       face: { ...faceSave(face, ['shadow', 'blush', 'lips', 'gloss']), brows: rig.browKey, lashes: rig.lashKey || null, lens, stickers: stickers.map((n) => n.save()) },
-    }));
+    }), { before: () => { zoneOff(); shelf.hide?.(); if (tab === 'shadow') { rig.settle('idle'); rig.blinking = true; } } });
     void el;
   },
 };

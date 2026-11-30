@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="302" height="195" viewBox="0 0 302 195">
+<defs>
+<clipPath id="a"><path id="d" d="M2.5 135C2.5 112 23 90 35 77C47 65 62 56 75 50C89 44 103 43 115 42C128 41 139 42 150 42.5C161 43 171 43 183 45C195 47 208 48 222 53C235 59 253 65 266 77C278 89 299 112 299 135C299 150 288 166 262 177Q150 158 40 177C14 166 2.5 152 2.5 135Z"/></clipPath>
+<clipPath id="b"><path id="n" d="M43 170C80 134 220 134 258 170C264 176 262 186 250 191C236 184 200 174.5 150 174.5C100 174.5 66 184 52 191C40 188 38 176 43 170Z"/></clipPath>
+</defs>
+<g fill="none" stroke-linecap="round"><path d="M162 50Q160 24 176 16" stroke="#8f0a19" stroke-width="30"/><path d="M162 50Q160 24 176 16" stroke="#e9293e" stroke-width="21"/></g>
+<use href="#d" fill="#d42438"/>
+<g clip-path="url(#a)"><use href="#d" x="-8" y="-13" fill="#ee3140"/></g>
+<path d="M16 112C22 80 58 58 112 52C70 66 44 86 32 114Z" fill="#fb6f7b"/>
+<path d="M30 152C80 126 150 112 205 104C232 100 248 108 241 122C236 130 222 134 200 136C150 140 100 148 60 162Z" fill="#d42438" clip-path="url(#a)"/>
+<use href="#d" fill="none" stroke="#8f0a19" stroke-width="4.5"/>
+<use href="#n" fill="#c81d33"/>
+<g clip-path="url(#b)"><use href="#n" y="-6" fill="#e52a3d"/></g>
+<use href="#n" fill="none" stroke="#8f0a19" stroke-width="4.5" stroke-linejoin="round"/>
+</svg>

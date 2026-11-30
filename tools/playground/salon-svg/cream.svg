@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="207" height="197" viewBox="0 0 207 197">
+<defs>
+<linearGradient id="b"><stop offset=".1" stop-color="#fea4c2"/><stop offset=".6" stop-color="#fba8c5"/><stop offset=".78" stop-color="#fb93b6"/><stop offset=".8" stop-color="#f97aa3"/><stop offset=".95" stop-color="#f97aa3"/><stop offset=".97" stop-color="#fc8db2"/></linearGradient>
+<linearGradient id="n" x2="0" y2="1"><stop offset=".6" stop-color="#fd95b8"/><stop offset=".75" stop-color="#f57ca6"/></linearGradient>
+<clipPath id="k"><path id="s" d="M2.7 100C2.7 78 10 68 20 66H186C196 68 203.3 78 203.3 100V148C203.3 180 160 193.3 103 193.3S2.7 180 2.7 148Z"/></clipPath>
+<path id="o" d="M24 57C24 34 62 20 103 20S182 34 182 57C182 74 146 84 103 84S24 74 24 57Z"/>
+<clipPath id="c"><path id="m" d="M28 66C26 54 38 44 56 42C62 34 76 30 88 30C94 24 100 14 102 8C103 4 105 2 107 3C112 6 118 14 122 24C126 30 136 32 144 34C160 36 170 46 172 60C172 74 146 84 103 84S28 76 28 66Z"/></clipPath>
+</defs>
+<g stroke="#d43d70" stroke-width="3.4">
+<use href="#s" fill="url(#b)"/>
+<g clip-path="url(#k)" stroke="none">
+<path d="M0 60H207V100C180 118 150 125 103 125S26 118 0 100Z" fill="#fdd3e2"/>
+<path d="M0 170C40 186 160 186 207 170V197H0Z" fill="#f97aa3"/>
+<path d="M14 118C9 132 9 150 14 164C17 150 19 134 25 122C28 116 17 112 14 118Z" fill="#fedbe8"/>
+</g>
+<use href="#s" fill="none"/>
+<path d="M13.7 56V92C13.7 106 58 114 103 114S192.3 106 192.3 92V56Z" fill="url(#n)"/>
+<path d="M13.7 56C13.7 27 56 11 103 11S192.3 27 192.3 56C192.3 77 150 90.5 103 90.5S13.7 77 13.7 56Z" fill="#ffb5d0"/>
+</g>
+<use href="#o" fill="#f46993"/>
+<use href="#m" fill="#faf1ea"/>
+<g clip-path="url(#c)"><path d="M20 66C60 80 140 78 180 56V90H20Z" fill="#f1e2d8"/>
+<path d="M34 62C70 44 130 42 172 52C130 52 72 53 34 62ZM84 36C100 27 116 25 130 30C114 31 100 32 84 36ZM110 5C116 12 120 22 126 28C118 26 114 16 110 5Z" fill="#ecdcd1"/></g>
+<path d="M28 66C26 54 38 44 56 42C62 34 76 30 88 30C94 24 100 14 102 8C103 4 105 2 107 3C112 6 118 14 122 24C126 30 136 32 144 34C160 36 170 46 172 60" fill="none" stroke="#dcb0a6" stroke-width="1.8" stroke-linejoin="round"/>
+</svg>

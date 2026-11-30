@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="198" height="191" viewBox="-1 1 198 191">
+<defs><clipPath id="zl"><rect x="-9999" y="-9999" width="10143.0" height="19998"/></clipPath><clipPath id="zr"><rect x="144.0" y="-9999" width="9999" height="19998"/></clipPath><symbol id="zp" overflow="visible">
+<defs>
+<path id="f" d="M70 6C88 6 98 16 102 32C107 52 136 66 136 90C136 106 108 114 70 114C32 114 4 106 4 90C4 66 33 52 38 32C42 16 52 6 70 6Z"/>
+<g id="L" stroke="#ae9592" stroke-width="2" stroke-linejoin="round">
+<use href="#f" y="9" fill="#fbf9f6"/>
+<path d="M4 90V99M136 90V99"/>
+<use href="#f" fill="#f5dcd4" stroke="#d6bcb7"/>
+<path d="M21 94C34 74 106 74 119 94C104 84 36 84 21 94Z" fill="#ebcdc7" stroke="none"/>
+<path d="M5 92C13 44 127 44 135 92L119 94C110 62 30 62 21 94Z" fill="#fdfbf9"/>
+<g stroke="none"><g fill="#f6a5ba"><circle cx="70" cy="47" r="4.6"/><circle cx="76" cy="51.4" r="4.6"/><circle cx="73.7" cy="58.4" r="4.6"/><circle cx="66.3" cy="58.4" r="4.6"/><circle cx="64" cy="51.4" r="4.6"/></g><circle cx="70" cy="53.4" r="3.4" fill="#ffd36b"/></g>
+</g>
+</defs>
+<g opacity=".08"><ellipse cx="70" cy="124" rx="64" ry="5"/><ellipse cx="218" cy="124" rx="64" ry="5"/></g>
+<use href="#L"/>
+<use href="#L" transform="matrix(-1 0 0 1 288 0)"/>
+</symbol></defs>
+<use href="#zp" clip-path="url(#zl)"/>
+<g transform="translate(-91.9 59.3)"><use href="#zp" clip-path="url(#zr)"/></g>
+</svg>

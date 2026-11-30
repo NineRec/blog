@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="194" height="290" viewBox="0 0 194 290">
+<defs>
+<linearGradient id="g"><stop offset=".1" stop-color="#80d6fd"/><stop offset=".1" stop-color="#73cefc"/><stop offset=".86" stop-color="#73cefc"/><stop offset=".86" stop-color="#43b1f4"/></linearGradient>
+<linearGradient id="c"><stop offset=".08" stop-color="#4dbbfa"/><stop offset=".08" stop-color="#36adf8"/><stop offset=".8" stop-color="#36adf8"/><stop offset=".8" stop-color="#209cef"/></linearGradient>
+<linearGradient id="t"><stop offset=".08" stop-color="#86d4fc"/><stop offset=".08" stop-color="#6dc7fa"/><stop offset=".8" stop-color="#6dc7fa"/><stop offset=".8" stop-color="#35abf6"/></linearGradient>
+<linearGradient id="l" x2="0" y2="1"><stop offset=".86" stop-color="#f8f7df"/><stop offset=".86" stop-color="#e6e9d8"/></linearGradient>
+</defs>
+<g stroke="#0263b8" stroke-width="4" stroke-linejoin="round">
+<path d="M44 56C29 64 4 96 3 154C3 200 9 249.9 25 274.3C40 290.9 156 290.9 171 274.3C187 249.9 193 200 193 154C192 96 167 64 152 56Z" fill="url(#g)"/>
+<path d="M43 64V16C43 6 66 3 98 3S153 6 153 16V64Q98 76 43 64Z" fill="url(#c)"/>
+<path d="M43 16C43 6 66 3 98 3S153 6 153 16V23Q98 35 43 23Z" fill="url(#t)" stroke-width="3"/>
+<path d="M77 27C80 47 114 47 117 27" fill="#0682d2" stroke-width="3.5"/>
+</g>
+<path d="M14 150C14 110 26 88 46 78 36 92 30 110 28 136 26 150 14 162 14 150Z" fill="#aee3fd"/>
+<path d="M25 162C25 124 50 106 97 106S169 124 169 162V225C169 250 155 260 135 260H59C39 260 25 250 25 225Z" fill="url(#l)"/>
+<g fill="#5bb52a" stroke="#3c941d" stroke-width="2.5" stroke-linejoin="round"><path d="M86 168C80 150 62 138 42 136 42 156 58 172 86 168Z"/><path d="M132 194C140 178 154 172 168 172 164 190 152 202 132 194Z"/></g>
+<g id="b"><circle cx="110" cy="164" r="28.5" fill="#3a5ec8" stroke="#1e3c9e" stroke-width="3"/><circle cx="107" cy="161" r="24" fill="#5375df"/><path d="M90 160C90 150 98 142 108 141 100 146 96 152 95 162 93 166 90 165 90 160Z" fill="#9fb3fb"/><path d="M113 145l3 4 5-1-2 5 3 4-5 0-2 5-3-4-5 1 2-5-3-4 5 0Z" fill="#2848b4"/></g><use href="#b" x="-37" y="32"/><use href="#b" x="10" y="47"/>
+</svg>

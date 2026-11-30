@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="338" height="142" viewBox="0 0 338 142">
+<defs>
+<linearGradient id="r" gradientUnits="userSpaceOnUse" x2="300" y2="110"><stop offset=".15" stop-color="#f95c8f"/><stop offset=".2" stop-color="#f8803c"/><stop offset=".25" stop-color="#fbb41e"/><stop offset=".31" stop-color="#f9e40e"/><stop offset=".43" stop-color="#e6ef1c"/><stop offset=".49" stop-color="#7ee344"/><stop offset=".57" stop-color="#7ee344"/><stop offset=".64" stop-color="#45d3e4"/><stop offset=".72" stop-color="#5cacf8"/><stop offset=".8" stop-color="#9a86f8"/><stop offset=".86" stop-color="#bc73f9"/><stop offset=".93" stop-color="#ee57f7"/></linearGradient>
+<linearGradient id="o" gradientUnits="userSpaceOnUse" x2="300" y2="110"><stop offset=".15" stop-color="#ae165a"/><stop offset=".24" stop-color="#b04a12"/><stop offset=".37" stop-color="#8f8a00"/><stop offset=".53" stop-color="#1e7c19"/><stop offset=".64" stop-color="#01788a"/><stop offset=".75" stop-color="#1550c0"/><stop offset=".87" stop-color="#6a08af"/></linearGradient>
+<path id="l" d="M50 30C80 26 105 27 122 31C136 34 141 46 140 62C139 85 130 106 110 116C98 122 80 124 66 118C48 110 38 92 37 70C36 50 36 32 50 30Z"/>
+<clipPath id="c"><use href="#l"/></clipPath>
+<g id="g">
+<path d="M44 80C40 56 44 38 60 35C80 32 100 33 112 36C90 38 66 40 58 52C52 62 50 72 50 84C50 90 45 88 44 80Z" fill="#8f82bb" clip-path="url(#c)"/></g>
+</defs>
+<path d="M168.5 22C150 20 130 4 100 4C60 4 25 7 10 15C2 19 2 44 8 50C12 54 18 54 19 62C21 80 24 108 36 122C50 138 70 140 90 139C115 138 135 120 145 105C152 94 156 72 168.5 61C181 72 185 94 192 105C202 120 222 138 247 139C267 140 287 138 301 122C313 108 316 80 318 62C319 54 325 54 329 50C335 44 335 19 327 15C312 7 277 4 237 4C207 4 187 20 168.5 22ZM50 30C80 26 105 27 122 31C136 34 141 46 140 62C139 85 130 106 110 116C98 122 80 124 66 118C48 110 38 92 37 70C36 50 36 32 50 30ZM287 30C257 26 232 27 215 31C201 34 196 46 197 62C198 85 207 106 227 116C239 122 257 124 271 118C289 110 299 92 300 70C301 50 301 32 287 30Z" fill-rule="evenodd" fill="url(#r)" stroke="url(#o)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M168.5 27C150 25 130 9 100 9C60 9 25 12 12 20C40 13 80 13 100 13C130 13 150 28 168.5 31C187 28 207 13 237 13C257 13 297 13 325 20C312 12 277 9 237 9C207 9 187 25 168.5 27Z" fill="#fff" fill-opacity=".35"/>
+<use href="#l" fill="#4b3c78" fill-opacity=".9" stroke="#3a2d48" stroke-width="4"/><use href="#l" transform="matrix(-1 0 0 1 337 0)" fill="#4b3c78" fill-opacity=".9" stroke="#3a2d48" stroke-width="4"/><use href="#g"/><use href="#g" x="161"/>
+</svg>

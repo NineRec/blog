@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="262" height="327" viewBox="0 0 262 327">
+<defs>
+<linearGradient id="c" x1="-42.5" x2="42.5" gradientUnits="userSpaceOnUse"><stop offset=".12" stop-color="#fb84be"/><stop offset=".16" stop-color="#fdd3ea"/><stop offset=".29" stop-color="#fdd3ea"/><stop offset=".33" stop-color="#fb82b6"/><stop offset=".64" stop-color="#fb82b6"/><stop offset=".67" stop-color="#e66699"/><stop offset=".86" stop-color="#e66699"/><stop offset=".89" stop-color="#fa7eb1"/></linearGradient>
+<linearGradient id="a" x1="-24.5" x2="24.5" gradientUnits="userSpaceOnUse"><stop offset=".08" stop-color="#fb7aa8"/><stop offset=".14" stop-color="#fbadc9"/><stop offset=".26" stop-color="#fbadc9"/><stop offset=".32" stop-color="#f87ca1"/><stop offset=".72" stop-color="#f87ca1"/><stop offset=".76" stop-color="#eb6c92"/></linearGradient>
+<linearGradient id="s" x1="-13" x2="13" gradientUnits="userSpaceOnUse"><stop offset=".4" stop-color="#fdf3f8"/><stop offset=".6" stop-color="#f6d4e2"/><stop offset=".9" stop-color="#e8bcd8"/></linearGradient>
+</defs>
+<g transform="translate(117.1 185.8) rotate(36.5)" stroke-width="3.5" stroke-linejoin="round">
+<path d="M-42.5 13V105C-42.5 140-38 158 0 158C38 158 42.5 140 42.5 105V13A42.5 9 0 0 0-42.5 13Z" fill="url(#c)" stroke="#ac2f66"/>
+<ellipse cy="13" rx="42.5" ry="9" fill="#fc95c4" stroke="#ac2f66"/>
+<ellipse cy="15" rx="33" ry="6" fill="#bf3a6f"/>
+<path d="M-12.8 20.5V-140H12.8V20.5Z" fill="url(#s)"/>
+<path d="M-12.8 20.5V-140M12.8-140V20.5" stroke="#b06ca0"/>
+<ellipse cy="-180.5" rx="24.5" ry="45.5" fill="url(#a)" stroke="#c6436f"/>
+</g>
+</svg>

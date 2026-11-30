@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="355" viewBox="0 0 360 355">
+<defs>
+<path id="d" d="M12 181C20 105 104 31.5 182 31.5S340 105 348 181Q300 140 248.5 179Q182 125 114.5 179Q60 140 12 181Z"/>
+<path id="h" d="M186.5 284V312.8A25.8 25.8 0 0 1 135 312.8V303"/>
+<clipPath id="c"><use href="#d"/></clipPath>
+</defs>
+<g stroke="#c82065" stroke-width="5" stroke-linejoin="round">
+<path d="M12 181Q60 163 110.5 205Q182 180 251.5 205Q300 158 348 181L300 150H60Z" fill="#ea468b"/>
+<g fill="#fb7db4"><circle cx="110.5" cy="205" r="8"/><circle cx="251.5" cy="205" r="8"/></g>
+</g>
+<rect x="174.5" y="150" width="20" height="130" fill="#e4d8f2" stroke="#8b539e" stroke-width="4"/>
+<g fill="none" stroke-linecap="round"><use href="#h" stroke="#cb1b5f" stroke-width="31"/><use href="#h" stroke="#fb5394" stroke-width="23"/></g>
+<path d="M180 284V312" stroke="#fda3c9" stroke-width="5" stroke-linecap="round"/>
+<use href="#d" fill="#fb9cc6"/>
+<g clip-path="url(#c)">
+<path d="M182 33C224 50 244 110 248.5 179L360 190V0Z" fill="#fb7bb6"/>
+<path d="M182 33C140 50 118 110 114.5 179H248.5C244 110 224 50 182 33Z" fill="#fbb3d4"/>
+<path d="M30 160C32 110 70 66 120 50C80 74 52 110 42 160Z" fill="#fdc6de"/>
+</g>
+<g fill="none" stroke="#c82065" stroke-linejoin="round">
+<path d="M182 33C140 50 118 110 114.5 179M182 33C224 50 244 110 248.5 179" stroke-width="4.5"/>
+<use href="#d" stroke-width="5"/>
+</g>
+<g fill="#fb7db4" stroke="#c82065" stroke-width="5"><circle cx="182" cy="17" r="15"/><circle cx="12" cy="181" r="9"/><circle cx="347.5" cy="181" r="9"/><circle cx="114.5" cy="179" r="8"/><circle cx="248.5" cy="179" r="8"/></g>
+</svg>

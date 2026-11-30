@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="318" viewBox="0 0 224 318">
+<defs>
+<linearGradient id="b"><stop offset=".17" stop-color="#9c573c"/><stop offset=".19" stop-color="#d9958a"/><stop offset=".32" stop-color="#d9958a"/><stop offset=".34" stop-color="#a1583f"/><stop offset=".7" stop-color="#a1583f"/><stop offset=".72" stop-color="#8f492e"/></linearGradient>
+<linearGradient id="c"><stop offset=".17" stop-color="#dd90ac"/><stop offset=".19" stop-color="#f6d0e0"/><stop offset=".32" stop-color="#f6d0e0"/><stop offset=".34" stop-color="#de8eab"/><stop offset=".7" stop-color="#de8eab"/><stop offset=".72" stop-color="#cc7892"/></linearGradient>
+<linearGradient id="w"><stop offset=".15" stop-color="#fde0c2"/><stop offset=".3" stop-color="#fbcda4"/><stop offset=".7" stop-color="#fbcda4"/><stop offset=".72" stop-color="#f4b98a"/></linearGradient>
+<linearGradient id="l"><stop offset=".3" stop-color="#ab6a4e"/><stop offset=".55" stop-color="#9c583c"/><stop offset=".6" stop-color="#874329"/></linearGradient>
+<clipPath id="k"><path id="o" d="M-27.5 -112V-124L-4-188Q0-196 4-188L27.5-124V-112Z"/></clipPath>
+</defs>
+<g transform="translate(111.2 164.4) rotate(33.2)" stroke-linejoin="round">
+<use href="#o" fill="url(#w)"/>
+<path d="M-30-155Q0-152 30-155V-210H-30Z" fill="url(#l)" clip-path="url(#k)"/>
+<path d="M-27.5 110V-120Q-18.3-108-9.2-120 0-108 9.2-120 18.3-108 27.5-120V110Z" fill="url(#b)"/>
+<path d="M-27.5 110V-124L-4-188Q0-196 4-188L27.5-124V110" fill="none" stroke="#6e3226" stroke-width="4"/>
+<path d="M-27.5 110V150A27.5 24 0 0 0 27.5 150V110Z" fill="url(#c)" stroke="#7e2c48" stroke-width="4"/>
+</g>
+</svg>

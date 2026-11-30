@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="333" height="311" viewBox="0 0 333 311">
+<defs><path id="e" d="M-60-96C-60-70-26-34 0-34S60-70 60-96A60 63 0 0 0-60-96Z"/>
+<path id="f" d="M-51-96C-51-72-22-42 0-42S51-72 51-96A51 55 0 0 0-51-96Z"/>
+<path id="h" d="M-46-84A47 47 0 0 1-12-145C-28-130-33-114-30-94C-29-80-44-74-46-84Z"/></defs>
+<g transform="translate(166 166)" stroke="#b06407" stroke-width="10">
+<use href="#e" fill="#e89f21" /><use href="#f" fill="#fac338" stroke="none" transform="translate(-4 -7)"/><use href="#h" fill="#fff1a0" stroke="none" transform=""/>
+<use href="#e" fill="#e89f21" transform="rotate(72)"/><use href="#f" fill="#fac338" stroke="none" transform="translate(-4 -7)rotate(72)"/><use href="#h" fill="#fff1a0" stroke="none" transform="rotate(72)rotate(-72 0 -98)"/>
+<use href="#e" fill="#e89f21" transform="rotate(288)"/><use href="#f" fill="#fac338" stroke="none" transform="translate(-4 -7)rotate(288)"/><use href="#h" fill="#fff1a0" stroke="none" transform="rotate(288)rotate(-288 0 -98)"/>
+<use href="#e" fill="#e89f21" transform="rotate(144)"/><use href="#f" fill="#fac338" stroke="none" transform="translate(-4 -7)rotate(144)"/><use href="#h" fill="#fff1a0" stroke="none" transform="rotate(144)rotate(-144 0 -98)"/>
+<use href="#e" fill="#e89f21" transform="rotate(216)"/><use href="#f" fill="#fac338" stroke="none" transform="translate(-4 -7)rotate(216)"/><use href="#h" fill="#fff1a0" stroke="none" transform="rotate(216)rotate(-216 0 -98)"/>
+<circle cy="-3" r="49" fill="#e89f21"/><circle cx="-4" cy="-9" r="42" fill="#fac338" stroke="none"/><circle cy="-3" r="49" fill="none"/>
+<use href="#h" fill="#fff1a0" stroke="none" transform="translate(0 77) scale(.8)"/></g></svg>

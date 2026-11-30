@@ -3,6 +3,7 @@
 import { el, anim, icon, roundButton } from '../core.js';
 import { sfx, unlock } from '../audio.js';
 import * as MANIFEST from './manifest.js';
+import VECTORS from './vectors.js';
 
 export const ART = 'assets/salon/';
 
@@ -36,7 +37,23 @@ function useAvif() {
   for (const [k, v] of Object.entries(MANIFEST)) if (k !== 'AVIF' && v && typeof v === 'object') walk(v);
   FORMAT = 'avif';
 }
-export const img = (name, cls = '') => `<img class="${cls}" src="${ART}${name}" alt="" draggable="false">`;
+/*
+ * Pictures drawn as SVG are not files but strings in vectors.js (one request for all of them, see salon-build.py
+ * vector_props); each is served from a blob URL made the first time it is shown. `swap` recolours one: {from: to}.
+ */
+const blobs = new Map();
+export function url(name, swap = null) {
+  const svg = VECTORS[name];
+  if (svg === undefined) return ART + name;
+  const key = swap ? `${name}|${JSON.stringify(swap)}` : name;
+  if (!blobs.has(key)) {
+    let text = svg;
+    for (const [a, b] of Object.entries(swap || {})) text = text.split(a).join(b);
+    blobs.set(key, URL.createObjectURL(new Blob([text], { type: 'image/svg+xml' })));
+  }
+  return blobs.get(key);
+}
+export const img = (name, cls = '') => `<img class="${cls}" src="${url(name)}" alt="" draggable="false">`;
 
 /** The room picture behind everything. */
 export function backdrop(ctx, name) {

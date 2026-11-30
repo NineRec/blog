@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="226" height="200" viewBox="-9 -2 226 200">
+<defs><clipPath id="zl"><rect x="-9999" y="-9999" width="10195.0" height="19998"/></clipPath><clipPath id="zr"><rect x="196.0" y="-9999" width="9999" height="19998"/></clipPath><symbol id="zp" overflow="visible">
+<defs>
+<clipPath id="c"><path id="o" d="M42 3C34 16 20 32 10 48C2 60-3 74-3 88C-3 104 4 114 16 119C30 125 50 127 72 127C96 127 116 126 128 120C140 114 147 102 147 88C147 72 143 58 137 44C133 32 128 16 124 3C120 12 120 24 118 32C112 44 98 50 82 50C64 50 51 44 46 34C43 26 44 12 42 3Z"/></clipPath>
+<g id="L" stroke="#8a0a0c" stroke-width="3.2" stroke-linejoin="round">
+<path d="M42 3C60 10 106 10 124 3V50H42Z" fill="#a50f1b"/>
+<ellipse cx="83" cy="42" rx="36" ry="12" fill="#f2737d" stroke="none"/>
+<use href="#o" fill="#ea1c2c" stroke="none"/>
+<g clip-path="url(#c)">
+<path d="M-6 74C26 100 116 100 150 74V130H-6Z" fill="#d0101e" stroke="none"/>
+<path d="M2 74C4 60 12 46 24 34C18 50 14 64 14 82C8 82 4 80 2 74Z" fill="#f64e5c" stroke="none"/>
+<path d="M32 64C46 72 70 74 96 70C78 76 58 80 38 76C33 74 30 68 32 64Z" fill="#f64e5c" stroke="none"/>
+<path d="M-6 88C24 112 120 112 150 88V130H-6Z" fill="#dc1424"/>
+</g>
+<use href="#o" fill="none"/>
+</g>
+</defs>
+<g opacity=".08"><ellipse cx="72" cy="127" rx="70" ry="4.5"/><ellipse cx="320" cy="127" rx="70" ry="4.5"/></g>
+<use href="#L"/>
+<use href="#L" transform="matrix(-1 0 0 1 392 0)"/>
+</symbol></defs>
+<use href="#zp" clip-path="url(#zl)"/>
+<g transform="translate(-183.5 62.7)"><use href="#zp" clip-path="url(#zr)"/></g>
+</svg>

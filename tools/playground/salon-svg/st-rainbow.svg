@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="312" height="209" viewBox="0 0 312 209">
+<defs><radialGradient id="g" gradientUnits="userSpaceOnUse" cx="159.3" cy="135.4" r="130" fx="159.5" fy="154"><stop offset=".2" stop-color="#2f97d0"/><stop offset=".266" stop-color="#2f97d0"/><stop offset=".276" stop-color="#5fcaf4"/><stop offset=".3" stop-color="#5fcaf4"/><stop offset=".31" stop-color="#8fdffb"/><stop offset=".405" stop-color="#8fdffb"/><stop offset=".415" stop-color="#70c44c"/><stop offset=".48" stop-color="#70c44c"/><stop offset=".49" stop-color="#92d95c"/><stop offset=".58" stop-color="#92d95c"/><stop offset=".59" stop-color="#fbdc55"/><stop offset=".648" stop-color="#fbdc55"/><stop offset=".658" stop-color="#ffee8a"/><stop offset=".752" stop-color="#ffee8a"/><stop offset=".762" stop-color="#f75f99"/><stop offset=".82" stop-color="#f75f99"/><stop offset=".83" stop-color="#ff84b8"/><stop offset=".918" stop-color="#ff84b8"/><stop offset=".928" stop-color="#d93b80"/></radialGradient>
+<path id="a" d="M33.3 160V135.4A126 126 0 0 1 285.3 135.4V160H187.5V150A28 28 0 0 0 131.5 150V160Z"/>
+<path id="l" d="M63.5 114.9C65.5 114.8 71.7 114.3 74.5 114.5 77.3 114.7 78.2 115.2 80.5 116.3 82.8 117.4 85.5 118.2 88.5 120.9 91.5 123.6 94.2 130.4 98.5 132.3 102.8 134.2 110.1 130.6 114.5 132.5 118.9 134.4 122.9 140.5 125.1 143.5 127.3 146.5 127.4 146.8 127.9 150.5 128.4 154.2 129 161 127.9 165.5 126.8 170 125.1 174.3 121.5 177.5 117.9 180.7 111.2 183.7 106.5 184.7 101.8 185.7 97.8 182.4 93.5 183.7 89.2 185 84.8 190.8 80.5 192.7 76.2 194.6 71.2 195.3 67.5 195.3 63.8 195.3 62 194.7 58.5 192.7 55 190.7 51 184.7 46.5 183.1 42 181.5 35.3 183.6 31.5 182.9 27.7 182.2 26.4 181.7 23.7 179.1 21 176.5 16.8 171.3 15.1 167.5 13.4 163.7 12.7 161 13.5 156.5 14.3 152 17.3 144.1 20.1 140.5 22.9 136.9 27.3 135.8 30.5 134.7 33.7 133.6 36.3 135.7 39.5 133.7 42.7 131.7 45.7 125.6 49.5 122.5 53.3 119.4 61.5 115 63.5 114.9Z"/>
+<path id="r" d="M241.5 114.9C243.3 114.8 247.8 113.8 251.5 114.5 255.2 115.2 259.7 115.8 263.5 118.9 267.3 122 270 130 274.5 133.3 279 136.6 286.5 135.3 290.5 138.7 294.5 142.1 297.2 149 298.5 153.5 299.8 158 298.7 162.3 298.1 165.5 297.5 168.7 296.5 170.3 294.9 172.5 293.3 174.7 291.1 177.2 288.5 178.9 285.9 180.6 282.8 181.9 279.5 182.5 276.2 183.1 272.3 181.2 268.5 182.7 264.7 184.2 260.8 189.2 256.5 191.3 252.2 193.4 247.3 195.2 242.5 195.1 237.7 195 231.3 192.5 227.5 190.7 223.7 188.9 223.2 185.1 219.5 184.1 215.8 183.1 209.3 185.4 205.5 184.9 201.7 184.4 199.1 182.9 196.5 181.3 193.9 179.7 191.7 178.3 189.9 175.5 188.1 172.7 186.1 168.7 185.5 164.5 184.9 160.3 184.1 155.6 186.1 150.5 188.1 145.4 194.3 137.4 197.5 134.1 200.7 130.8 201.8 131.2 205.5 130.7 209.2 130.2 215.6 132.5 219.5 130.9 223.4 129.3 225.4 123.5 228.9 120.9 232.4 118.3 239.7 115 241.5 114.9Z"/>
+<g id="c"><use href="#l"/><use href="#r"/></g>
+<clipPath id="k"><use href="#l"/><use href="#r"/></clipPath></defs>
+<g fill="none" stroke-linejoin="round">
+<use href="#a" stroke="#e7e2ea" stroke-width="20"/>
+<use href="#c" stroke="#e7e2ea" stroke-width="25"/>
+<use href="#a" stroke="#fffcff" stroke-width="18"/>
+<use href="#c" stroke="#fffcff" stroke-width="23" fill="#fffcff"/>
+<use href="#a" fill="url(#g)"/>
+<use href="#c" fill="#d9cdf2"/>
+<g clip-path="url(#k)"><use href="#c" fill="#f1e9fe" transform="translate(2 -15)"/></g>
+<g fill="#fdfcff"><ellipse cx="65" cy="129" rx="13" ry="6.5" transform="rotate(-28 65 129)"/><ellipse cx="243" cy="129" rx="13" ry="6.5" transform="rotate(-28 243 129)"/></g>
+<use href="#c" stroke="#9d78ba" stroke-width="7"/>
+</g>
+</svg>

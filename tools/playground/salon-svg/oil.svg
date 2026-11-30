@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="147" height="360" viewBox="0 0 147 360">
+<defs>
+<linearGradient id="o" x2="0" y2="1"><stop offset="0" stop-color="#e8a600"/><stop offset="1" stop-color="#f8c205"/></linearGradient>
+<linearGradient id="c"><stop offset=".1" stop-color="#fdc851"/><stop offset=".14" stop-color="#fff0b5"/><stop offset=".32" stop-color="#fff0b5"/><stop offset=".36" stop-color="#fbc74b"/><stop offset=".68" stop-color="#fbc74b"/><stop offset=".71" stop-color="#f1a430"/><stop offset=".88" stop-color="#f1a430"/><stop offset=".91" stop-color="#fcb53e"/></linearGradient>
+<linearGradient id="p"><stop offset=".2" stop-color="#fe86b3"/><stop offset=".24" stop-color="#ffcfe4"/><stop offset=".38" stop-color="#ffcfe4"/><stop offset=".42" stop-color="#fd75a6"/><stop offset=".68" stop-color="#fb6d9f"/><stop offset=".72" stop-color="#f75f93"/></linearGradient>
+<clipPath id="k"><path id="t" d="M-13.5 25V80A13.5 13.5 0 0 0 13.5 80V25Z"/></clipPath>
+</defs>
+<g stroke="#b97c05" stroke-width="3" stroke-linejoin="round">
+<path d="M32 233.5H98C118 233.5 128.5 244 128.5 262V328C128.5 350 116 356.5 94 356.5H37C15 356.5 2.5 350 2.5 328V262C2.5 244 13 233.5 32 233.5Z" fill="#fbe39a"/>
+<path d="M11 261V330C11 342 18 347 32 347H100C114 347 121 342 121 330V261Z" fill="url(#o)" stroke="none"/>
+<ellipse cx="66" cy="261" rx="55" ry="9" fill="#fcd203" stroke="none"/>
+<path d="M20 282C20 276 33 276 33 282V326C33 332 20 332 20 326Z" fill="#fde9a0" stroke="none"/>
+<path d="M30.5 233V206.5A34 10.5 0 0 1 98.5 206.5V233Q64.5 249 30.5 233Z" fill="#fbe7a5"/>
+<ellipse cx="64.5" cy="205" rx="27" ry="5" fill="#f2c650" stroke="none"/>
+<path d="M30 216Q64.5 224 99 216M30 227Q64.5 235 99 227" fill="none" stroke="#dba516" stroke-width="2"/>
+<path d="M63.5 158C58 165 52.5 171 52.5 179A11 11 0 0 0 74.5 179C74.5 171 69 165 63.5 158Z" fill="#fdd40d" stroke="#b67404" stroke-width="2.6"/>
+</g>
+<g transform="translate(100 73.3)rotate(24.6)" stroke-width="3" stroke-linejoin="round">
+<path d="M-23.5 -15V-54A23.5 23.5 0 0 1 23.5 -54V-15Z" fill="url(#p)" stroke="#c53c6a"/>
+<use href="#t" fill="#cbccd3"/>
+<g clip-path="url(#k)"><path d="M-8 25H-3V100H-8Z" fill="#f2f4f8"/><path d="M-14 52H14V100H-14Z" fill="#fcd80a"/><path d="M-14 52H14V56H-14Z" fill="#ffef9a"/><path d="M-8 58H-3V100H-8Z" fill="#fff6b0"/></g>
+<use href="#t" fill="none" stroke="#b67404"/>
+<path d="M-13.5 25V52M13.5 25V52" stroke="#8e8d94"/>
+<rect x="-35.3" y="-19" width="70.6" height="46" rx="7" fill="url(#c)" stroke="#b06d05"/>
+</g>
+</svg>

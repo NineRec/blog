@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="196" viewBox="0 0 288 196">
+<defs>
+<linearGradient id="r" gradientUnits="userSpaceOnUse" x2="280" y2="210"><stop offset=".286" stop-color="#f33f7c"/><stop offset=".294" stop-color="#fc8f26"/><stop offset=".405" stop-color="#fc8f26"/><stop offset=".413" stop-color="#fbd63a"/><stop offset=".55" stop-color="#fbd63a"/><stop offset=".558" stop-color="#64d85e"/><stop offset=".679" stop-color="#64d85e"/><stop offset=".687" stop-color="#05b2f5"/><stop offset=".782" stop-color="#05b2f5"/><stop offset=".79" stop-color="#9e47e2"/></linearGradient>
+<path id="b" d="M1.5 100C1.5 165 55 194 144 194S286.5 165 286.5 100C286.5 62 268 42 250 36H40C20 42 1.5 62 1.5 100Z"/>
+<ellipse id="e" cx="145" cy="53" rx="112.3" ry="44.5"/>
+<clipPath id="c"><use href="#b"/></clipPath>
+<clipPath id="k"><use href="#b" y="-11"/></clipPath>
+<mask id="m"><rect width="288" height="196" fill="#fff"/><path id="h" d="M62 71A93 32.4 0 0 0 229 71A93 32.4 0 0 0 62 71Z"/></mask>
+</defs>
+<g mask="url(#m)">
+<use href="#b" fill="#fbc93a" stroke="#9f5d04" stroke-width="3"/>
+<g clip-path="url(#c)"><g clip-path="url(#k)"><rect width="288" height="196" fill="url(#r)"/><use href="#b" y="-11" fill="none" stroke="#000" stroke-opacity=".1" stroke-width="18"/></g>
+<use href="#b" y="-11" fill="none" stroke="#9f5d04" stroke-width="2"/></g>
+<path d="M11 100C22 112 46 119 74 119C80 118 80 112 73 110C50 106 32 98 22 87C15 85 10 92 11 100Z" fill="#fff" fill-opacity=".4"/>
+<use href="#e" fill="#e09210" stroke="#9f5d04" stroke-width="17"/>
+<use href="#e" fill="none" stroke="#f9c232" stroke-width="12"/>
+<use href="#e" y="-3" fill="none" stroke="#fee57a" stroke-width="5"/>
+<use href="#h" fill="none" stroke="#a35e00" stroke-width="7"/>
+</g>
+</svg>

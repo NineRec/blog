@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="246" height="331" viewBox="0 0 246 331">
+<clipPath id="c"><path id="d" d="M122.5 7C160 50 238.5 130 238.5 213A116 111 0 0 1 6.5 213C6.5 130 85 50 122.5 7Z"/></clipPath>
+<use href="#d" fill="#a548e2"/>
+<g clip-path="url(#c)">
+<path fill="#c981f7" d="M122 0L0 205L64 190L122 64ZM0 220L76 232L60 305L40 331H0Z"/>
+<path fill="#8b31df" d="M0 210L64 190L76 232ZM76 232L122 266L60 305ZM246 210L180 190L168 232ZM168 232L122 266L184 305Z"/>
+<path fill="#bd6ef0" d="M60 305L122 266L184 305L122 331Z"/>
+<path fill="#e8bcfe" d="M122 64C142 100 180 150 180 192C180 225 150 245 122 266C94 245 64 225 64 192C64 150 102 100 122 64Z"/>
+<path fill="#dba2f9" d="M122 64C142 100 180 150 180 192C180 225 150 245 122 266L122 185Z"/>
+<path fill="#f3dcff" d="M100 44C72 74 42 118 32 160C30 172 44 170 46 160C56 126 80 90 108 58C114 50 106 38 100 44Z"/>
+</g>
+<use href="#d" fill="none" stroke="#5d1890" stroke-width="12" stroke-linejoin="round"/>
+</svg>

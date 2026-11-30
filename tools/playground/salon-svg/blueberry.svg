@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="308" height="268" viewBox="0 0 308 268">
+<defs>
+<radialGradient id="g" cx="-18" cy="-28" r="112" gradientUnits="userSpaceOnUse"><stop offset=".52" stop-color="#5c7ae1"/><stop offset=".56" stop-color="#4c68d0"/><stop offset=".78" stop-color="#4c68d0"/><stop offset=".82" stop-color="#3c55bd"/></radialGradient>
+<clipPath id="a"><path id="l" d="M20.5 54.9c16.7-4.5 36.3 4 51 10.8 3.9 1.9 7.1-4.3 8.8-2.1 1.7 2.1-1.1 22.2-.8 26.9 .4 4.9 6.7 21.4 4.8 24-5.1 6.9-25.7 7.8-34.8 11.4-4.6 1.7-8.4 5.5-13 7-5.4 1.8 0-4.8-.6-6.4-1.3-3.1-5-5.4-7-8-10.4-13.8-14.4-28.9-14.4-46 0-5.4-.3-15.9 6-17.6Z"/></clipPath>
+<clipPath id="c"><path id="r" d="M279.5 66.9c3.8-.9 22-.7 24.4 2.1 1.4 1.6 .6 5.6 .6 7.5 0 18.8-6.1 40.6-21 53.2-2.4 2-6.1 4.9-7.6 7.8-.5 1.1 1.7 5.8 .3 5.8-.2 0-17.1-13.7-19.7-15.5-7.8-5.1-28.3-8.5-31.3-17.3-.6-2 3.6-13.7 4.1-17 .6-3.7-1-8.8 1.4-12 3.4-4.6 3.7 2.8 7.8 .9 3.2-1.6 5.8-4.4 9-6.1 10.5-5.8 20.8-6.7 32-9.4Z"/></clipPath>
+<path id="t" d="M0 25L-9.1 12.5L-23.8 7.7L-14.7 -4.8L-14.7 -20.2L-0 -15.5L14.7 -20.2L14.7 -4.8L23.8 7.7L9.1 12.5Z" stroke-linejoin="round"/>
+<g id="b"><circle r="75" fill="url(#g)" stroke="#1c3184" stroke-width="5"/><path d="M-63.9 23.3A68 68 0 0 1-39-55.7Q-55-17-63.9 23.3Z" fill="#86a2f5"/></g>
+<g id="k"><use href="#t" fill="#1c3184" stroke="#1c3184" stroke-width="19"/><use href="#t" fill="#4e63cc" stroke="#4c61ca" stroke-width="10"/></g>
+</defs>
+<use href="#l" fill="#62a508"/><use href="#r" fill="#62a508"/>
+<path d="M0 0H64L16 104H0Z" fill="#7aba10" clip-path="url(#a)"/>
+<path d="M220 0H308V70L230 90Z" fill="#7aba10" clip-path="url(#c)"/>
+<path d="M17 58L80 108M302 69L235 115" stroke="#4a8a05" stroke-width="3" stroke-linecap="round"/>
+<g fill="none" stroke="#3a7c02" stroke-width="4" stroke-linejoin="round"><use href="#l"/><use href="#r"/></g>
+<use href="#b" transform="translate(154.9 84) scale(1.034)"/>
+<use href="#k" transform="translate(157 25) rotate(-3) scale(1 .8)"/>
+<use href="#b" transform="translate(77.2 190.4) scale(.972)"/>
+<use href="#k" transform="translate(69 157) rotate(-14) scale(1.05 .95)"/>
+<use href="#b" transform="translate(215.4 189.2) scale(1.021)"/>
+<use href="#k" transform="translate(233 152) scale(1.08 .88)"/>
+</svg>

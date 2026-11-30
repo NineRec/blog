@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="283" height="245" viewBox="0 0 283 245">
+<clipPath id="c"><path id="b" clip-rule="evenodd" fill-rule="evenodd" d="M1.2 160C1.2 122 24 92 58 80H223C257 92 279.8 122 279.8 160A139.3 81.8 0 0 1 1.2 160ZM39.5 167a101.5 38.5 0 1 0 203 0a101.5 38.5 0 1 0-203 0Z"/></clipPath>
+<clipPath id="k"><circle id="s" cx="141" cy="77.5" r="63"/></clipPath>
+<use href="#b" fill="#a3a5c2"/>
+<g clip-path="url(#c)">
+<ellipse cx="140.5" cy="150" rx="140" ry="82" fill="#d4d4ea"/>
+<ellipse cx="141" cy="150" rx="101.5" ry="38.5" fill="#a3a5c2"/>
+<path fill="#f4f5fb" d="M14 140C18 120 34 104 58 94C62 92 66 98 62 101C42 112 28 126 22 144C20 150 13 146 14 140Z"/>
+</g>
+<use href="#b" fill="none" stroke="#666891" stroke-width="5"/>
+<circle cx="140.5" cy="81" r="78.5" fill="#a7a9cb" stroke="#656891" stroke-width="5"/>
+<circle cx="140.5" cy="78" r="75" fill="#dedfef"/>
+<use href="#s" fill="#1ba6ef"/>
+<g clip-path="url(#k)">
+<path fill="#3cc6fb" d="M95 58L140 38L190 64L186 116L140 106L100 126Z"/>
+<path fill="#5bd7ff" d="M103 82V125L140 106ZM176 70L170 120L140 106Z"/>
+<path fill="#0495e3" d="M60 100L100 126L140 106L186 120L222 100V160H60Z"/>
+<path fill="#e9f9ff" d="M88 76C90 50 108 30 134 26C141 25 142 34 135 36C114 40 101 56 98 76C97 84 88 84 88 76Z"/>
+</g>
+<use href="#s" fill="none" stroke="#2f5a8e" stroke-width="3"/>
+</svg>

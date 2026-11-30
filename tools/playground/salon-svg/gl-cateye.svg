@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="327" height="133" viewBox="0 0 327 133">
+<defs>
+<path id="l" d="M37 36C50 29 66 26 84 26.5C106 27 128 38 137 52C142 60 141 70 136 82C128 100 112 116 90 116C68 116 52 100 42 82C36 70 32 60 33 50C33.5 44 35 40 37 36Z"/>
+<path id="o" d="M163 42.5C152 42.5 142 31 122 20.5C107 13 95 8.5 86 7.5C66 3.5 32 3 15 3.5C6 4 3 13 3 24C3 52 20 80 36 100C52 120 70 129 90 129C116 129 134 112 146 94C152 84 156 66 163 64.5"/>
+<clipPath id="c"><use href="#l"/></clipPath>
+</defs>
+<g id="h">
+<path d="M163 42.5C152 42.5 142 31 122 20.5C107 13 95 8.5 86 7.5C66 3.5 32 3 15 3.5C6 4 3 13 3 24C3 52 20 80 36 100C52 120 70 129 90 129C116 129 134 112 146 94C152 84 156 66 163 64.5ZM37 36C50 29 66 26 84 26.5C106 27 128 38 137 52C142 60 141 70 136 82C128 100 112 116 90 116C68 116 52 100 42 82C36 70 32 60 33 50C33.5 44 35 40 37 36Z" fill="#f8ede5" fill-rule="evenodd"/>
+<use href="#o" fill="none" stroke="#a08090" stroke-width="4"/>
+<g fill-opacity=".86" clip-path="url(#c)"><use href="#l" fill="#4e4070"/><path d="M117 38L143 52L88 119L62 105Z" fill="#6a588c"/></g>
+<ellipse cx="62" cy="47" rx="14" ry="5.5" fill="#a69cc9" fill-opacity=".9" transform="rotate(-18 62 47)"/>
+<use href="#l" fill="none" stroke="#3a2d50" stroke-width="4"/>
+</g>
+<use href="#h" transform="matrix(-1 0 0 1 326 0)"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="171" viewBox="0 0 360 171">
+<linearGradient id="g" x2="0" y2="1"><stop offset=".5" stop-color="#f3f1fd"/><stop offset=".6" stop-color="#e3e0f7"/><stop offset=".85" stop-color="#d4d0ef"/></linearGradient>
+<g fill="url(#g)" stroke="#948fb2" stroke-width="3">
+<g id="a"><path d="M60 75L182 70V108L150 135L120 150L80 120Z" stroke="none" fill="#d9d5f1"/>
+<ellipse cx="127" cy="147" rx="28" ry="17" transform="rotate(-58 127 147)"/>
+<ellipse cx="93" cy="146" rx="33" ry="17" transform="rotate(-42 93 146)"/>
+<ellipse cx="72" cy="132" rx="41" ry="18" transform="rotate(-22 72 132)"/>
+<ellipse cx="49" cy="106" rx="44" ry="18.5" transform="rotate(-14 49 106)"/>
+<ellipse cx="41" cy="71" rx="38" ry="21" transform="rotate(-4 41 71)"/>
+<ellipse cx="160" cy="122" rx="21" ry="14" transform="rotate(-62 160 122)"/>
+<ellipse cx="118" cy="113" rx="32" ry="17" transform="rotate(-24 118 113)"/>
+<ellipse cx="90" cy="95" rx="33" ry="18" transform="rotate(-12 90 95)"/>
+</g><use href="#a" transform="matrix(-1 0 0 1 360 0)"/>
+<g id="b"><ellipse cx="172" cy="101" rx="13" ry="10" transform="rotate(15 172 101)"/><ellipse cx="155" cy="95" rx="17" ry="12.5" transform="rotate(18 155 95)"/><ellipse cx="135" cy="86" rx="20" ry="13.5" transform="rotate(18 135 86)"/><ellipse cx="113" cy="73" rx="22" ry="14" transform="rotate(14 113 73)"/><ellipse cx="92" cy="58" rx="21" ry="14" transform="rotate(6 92 58)"/></g><use href="#b" transform="matrix(-1 0 0 1 360 0)"/>
+<path d="M31 14C31 4 41 2 53 7C80 17 112 20 132 28C150 36 160 66 180 68C200 66 210 36 228 28C248 20 280 17 307 7C319 2 329 4 329 14C329 22 327 36 318 42C308 47 294 49 284 50L275 52L268 50L247 63L225 77L205 87L188 95L180 97L172 95L155 87L135 77L113 63L92 50L85 52C70 50 52 47 42 42C33 36 31 22 31 14Z" fill="#f2f0fc" stroke="none"/>
+<path d="M76 50C66 49 52 47 42 42C33 36 31 22 31 14C31 4 41 2 53 7C80 17 112 20 132 28C150 36 160 66 180 68C200 66 210 36 228 28C248 20 280 17 307 7C319 2 329 4 329 14C329 22 327 36 318 42C308 47 294 49 284 50" fill="none"/></g></svg>

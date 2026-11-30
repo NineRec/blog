@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="152" viewBox="-8 2 208 152">
+<defs><clipPath id="zl"><rect x="-9999" y="-9999" width="10187.5" height="19998"/></clipPath><clipPath id="zr"><rect x="188.5" y="-9999" width="9999" height="19998"/></clipPath><symbol id="zp" overflow="visible">
+<defs>
+<linearGradient id="g" x2="0" y2="1"><stop offset=".45" stop-color="#efedf3"/><stop offset=".64" stop-color="#c8c2ce"/><stop offset=".86" stop-color="#a199aa"/><stop offset="1" stop-color="#d7d3dd"/></linearGradient>
+<clipPath id="c"><path id="b" d="M-2 62C-2 44 12 30 25 22C33 12 52 8 75 8C98 8 116 12 124 22C132 32 136 46 136 64C136 86 120 98 78 98C40 98 14 96 4 86C-2 80-2 72-2 62Z"/></clipPath>
+<mask id="m"><path d="M-4 0H140V106H-4Z" fill="#fff"/><ellipse id="o" cx="75" cy="39" rx="44" ry="13.5"/></mask>
+<g id="s" stroke="#655e68" stroke-width="3" stroke-linejoin="round">
+<g mask="url(#m)">
+<use href="#b" fill="#8a8392" transform="translate(0 5)"/>
+<use href="#b" fill="url(#g)"/>
+<g clip-path="url(#c)" fill="#e7e4ed" stroke="none"><ellipse cx="14" cy="72" rx="5" ry="14" transform="rotate(25 14 72)"/><ellipse cx="112" cy="84" rx="10" ry="3.5" transform="rotate(-20 112 84)"/></g>
+<use href="#b" fill="none"/>
+<ellipse cx="74.5" cy="32.5" rx="50" ry="24.5" fill="#eeebf1"/>
+<ellipse cx="75" cy="33" rx="45.5" ry="20" fill="#d6d1dc" stroke="none"/>
+</g>
+<use href="#o" fill="#aaa3b0" stroke="#6f6f8a" stroke-width="2.5"/>
+</g>
+</defs>
+<use href="#s"/><use href="#s" transform="matrix(-1 0 0 1 377 0)"/>
+</symbol></defs>
+<use href="#zp" clip-path="url(#zl)"/>
+<g transform="translate(-184.0 46.8)"><use href="#zp" clip-path="url(#zr)"/></g>
+</svg>

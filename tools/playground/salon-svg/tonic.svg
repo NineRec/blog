@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="301" viewBox="0 0 140 301">
+<defs>
+<linearGradient id="b"><stop offset=".1" stop-color="#74dc4a"/><stop offset=".13" stop-color="#5fd538"/><stop offset=".86" stop-color="#5fd538"/><stop offset=".88" stop-color="#4fcb2e"/></linearGradient>
+<linearGradient id="c"><stop offset=".25" stop-color="#bfe8dc"/><stop offset=".3" stop-color="#ade0d2"/><stop offset=".85" stop-color="#ade0d2"/><stop offset=".88" stop-color="#95d0bf"/></linearGradient>
+<clipPath id="k"><path id="s" d="M26 113C8 118 2.7 135 2.7 155V270C2.7 290 14 297.3 35 297.3H105C126 297.3 136.3 290 136.3 270V155C136.3 135 131 118 112 113Z"/></clipPath>
+</defs>
+<use href="#s" fill="url(#b)"/>
+<g clip-path="url(#k)">
+<path d="M0 262C30 274 110 274 140 262V301H0Z" fill="#45c829"/>
+<path d="M22 122C12 128 8 138 8 150C14 140 22 132 34 128C38 124 28 118 22 122Z" fill="#a6ef7c"/>
+</g>
+<use href="#s" fill="none" stroke="#0b8a1c" stroke-width="3.4"/>
+<rect x="18" y="160" width="108" height="97" rx="12" fill="#f2fac4"/>
+<path d="M55 254Q54 240 60 230" fill="none" stroke="#4da018" stroke-width="5" stroke-linecap="round"/>
+<g fill="#7ad232"><path id="l" d="M57 236C38 232 26 210 34 180C50 186 66 204 57 236ZM58 232C58 205 72 182 115 173C118 202 106 228 58 232Z"/></g>
+<path d="M56 234Q42 210 34 180C50 186 66 204 57 236ZM60 230Q88 210 115 173C118 202 106 228 58 232Z" fill="#55b41a"/>
+<g fill="none" stroke="#3a9a12" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><use href="#l"/><path d="M60 230Q88 210 112 177M56 234Q42 210 36 184"/></g>
+<path d="M36.7 68V14C36.7 6 41 2.7 50 2.7H86C95 2.7 99.3 6 99.3 14V68Z" fill="url(#c)" stroke="#4ca68c" stroke-width="3"/>
+<path d="M49.5 63V23C49.5 18 52 16 56 16H82C86 16 88.5 18 88.5 23V63Z" fill="#d8f2bd" stroke="#6aab93" stroke-width="2.5"/>
+<circle cx="69" cy="33" r="5.5" fill="#8cc6ae" stroke="#6aab93" stroke-width="2"/>
+<path d="M25.7 76C25.7 69 30 67.7 36 67.7H101C107 67.7 111.3 69 111.3 76V108C111.3 112 100 113.5 68.5 113.5S25.7 112 25.7 108Z" fill="#30b252" stroke="#0d8a2e" stroke-width="3.2"/>
+<path d="M27 77H110" stroke="#4ec86f" stroke-width="5"/>
+<path d="M36 82V109M47 82V111M58 82V112M69 82V112M80 82V112M91 82V111M102 82V109" stroke="#25a24a" stroke-width="2"/>
+</svg>

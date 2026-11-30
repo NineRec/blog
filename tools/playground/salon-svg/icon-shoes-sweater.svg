@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="245" height="309" viewBox="-2 5 245 309">
+<defs><clipPath id="zl"><rect x="-9999" y="-9999" width="10196.0" height="19998"/></clipPath><clipPath id="zr"><rect x="197.0" y="-9999" width="9999" height="19998"/></clipPath><symbol id="zp" overflow="visible">
+<defs>
+<clipPath id="b"><path id="v" d="M24 70V104C22 120 12 134 9 150C8 156 8 162 8 168H151C151 160 150 150 148 140C146 128 144 116 144 104V70Z"/></clipPath>
+<clipPath id="s"><path id="o" d="M5 172C5 166 8 164 14 164H146C152 164 155 166 155 172V188C155 196 150 202 140 205C110 210 50 210 20 205C10 202 5 196 5 188Z"/></clipPath>
+<g id="L" stroke="#a985bd" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M34 22C50 8 122 8 140 22L128 34H46Z" fill="#d8c1e2" stroke="none"/>
+<use href="#v" fill="#f3e5f2"/>
+<g clip-path="url(#b)" stroke="none">
+<path d="M0 148C40 160 120 160 160 146V170H0Z" fill="#e5d1ea"/>
+<path d="M14 158C20 128 50 112 84 112C118 112 142 128 147 156C130 134 110 126 84 126C56 126 32 136 14 158Z" fill="#fdf9fd"/>
+</g>
+<path d="M14 158C20 128 50 112 84 112C118 112 142 128 147 156" fill="none" stroke="#cdb2d8" stroke-width="2.4"/>
+<use href="#v" fill="none"/>
+<use href="#o" fill="#dcc5e8"/>
+<path d="M0 172H160V181H0Z" fill="#fbf9f6" stroke="none" clip-path="url(#s)"/>
+<use href="#o" fill="none"/>
+<path d="M27 204V199M53 208V203M103 208V203M130 205V200" stroke="#bf9fd0" stroke-width="3"/>
+<path d="M8 44A8.7 8.7 0 0 1 9 30A8.1 8.1 0 0 1 16 19A7.8 7.8 0 0 1 27 13A6.9 6.9 0 0 1 38 15A7.9 7.9 0 0 1 48 23A7.3 7.3 0 0 1 59 27A8.2 8.2 0 0 1 72 29A8.7 8.7 0 0 1 86 30A8.7 8.7 0 0 1 100 29A8.3 8.3 0 0 1 113 26A7.8 7.8 0 0 1 125 22A8.4 8.4 0 0 1 136 14A7.5 7.5 0 0 1 148 13A7.6 7.6 0 0 1 158 20A8.3 8.3 0 0 1 164 32A8.8 8.8 0 0 1 166 46A8.8 8.8 0 0 1 164 60A8.3 8.3 0 0 1 158 72A8.6 8.6 0 0 1 146 79A8.9 8.9 0 0 1 132 82A8.8 8.8 0 0 1 118 84A8.7 8.7 0 0 1 104 85A8.7 8.7 0 0 1 90 86A8.7 8.7 0 0 1 76 86A8.7 8.7 0 0 1 62 85A8.7 8.7 0 0 1 48 84A8.8 8.8 0 0 1 34 82A7.7 7.7 0 0 1 22 79A7.6 7.6 0 0 1 12 72A9.2 9.2 0 0 1 7 58A8.7 8.7 0 0 1 8 44Z" fill="#fcf8fb"/>
+<path d="M30 50a6 6 0 0 1 8-6M70 64a6 6 0 0 1 8-6M112 46a6 6 0 0 1 8-6M140 64a6 6 0 0 1 8-6M48 34a5 5 0 0 1 7-4M100 70a5 5 0 0 1 7-4" fill="none" stroke="#dcc8e6" stroke-width="2.2"/>
+</g>
+</defs>
+<g opacity=".08"><ellipse cx="80" cy="209" rx="70" ry="4"/><ellipse cx="314" cy="209" rx="70" ry="4"/></g>
+<use href="#L"/>
+<use href="#L" transform="matrix(-1 0 0 1 394 0)"/>
+</symbol></defs>
+<use href="#zp" clip-path="url(#zl)"/>
+<g transform="translate(-151.4 97.7)"><use href="#zp" clip-path="url(#zr)"/></g>
+</svg>

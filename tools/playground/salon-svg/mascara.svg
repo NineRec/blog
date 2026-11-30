@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="271" height="336" viewBox="0 0 271 336">
+<defs>
+<linearGradient id="n" x1="-33" x2="31" gradientUnits="userSpaceOnUse"><stop offset=".12" stop-color="#ed78ac"/><stop offset=".15" stop-color="#fca6d3"/><stop offset=".3" stop-color="#fca6d3"/><stop offset=".33" stop-color="#e8679f"/><stop offset=".7" stop-color="#e8679f"/><stop offset=".73" stop-color="#d14a85"/></linearGradient>
+<linearGradient id="y" x1="-45" x2="45" gradientUnits="userSpaceOnUse"><stop offset=".08" stop-color="#f6ce5d"/><stop offset=".1" stop-color="#fdeeae"/><stop offset=".33" stop-color="#fdeeae"/><stop offset=".35" stop-color="#fdcb62"/><stop offset=".76" stop-color="#fdcb62"/><stop offset=".78" stop-color="#f3ab41"/></linearGradient>
+<linearGradient id="c" x1="-34" x2="40" gradientUnits="userSpaceOnUse"><stop offset=".08" stop-color="#f980b8"/><stop offset=".12" stop-color="#f9cfe6"/><stop offset=".28" stop-color="#f9cfe6"/><stop offset=".32" stop-color="#fb80b4"/><stop offset=".7" stop-color="#fb80b4"/><stop offset=".73" stop-color="#ec679c"/></linearGradient>
+<linearGradient id="s" x1="-14" x2="8" gradientUnits="userSpaceOnUse"><stop offset=".2" stop-color="#855078"/><stop offset=".25" stop-color="#a86a9a"/><stop offset=".4" stop-color="#a86a9a"/><stop offset=".45" stop-color="#7c416e"/><stop offset=".75" stop-color="#7c416e"/><stop offset=".8" stop-color="#5f2554"/></linearGradient>
+<clipPath id="k"><path id="T" d="M-45-60C-45-74-41-80-32-81L30-87C40-88 45-82 45-70V-20C44 30 37 80 32 116Q29 131 0 131Q-29 131-32 116C-37 80-44 30-45-20Z"/></clipPath>
+<path id="L" d="M-31 1Q-6-12 22-4Q-3 10-31 1Z"/>
+</defs>
+<g transform="translate(190.5 209.1) rotate(26)" stroke="#952152" stroke-width="4" stroke-linejoin="round">
+<path d="M-33-116V-77H31V-116" fill="url(#n)"/>
+<path d="M-33-102Q-1-96 31-102M-33-90Q-1-84 31-90" fill="none" stroke-width="3.5"/>
+<ellipse cx="-1" cy="-116" rx="32" ry="8.5" fill="#f37fb6"/>
+<ellipse cx="-2" cy="-117.5" rx="22" ry="4.5" fill="#a82863" stroke="none"/>
+<use href="#T" fill="#f06ca4" stroke="none"/>
+<g clip-path="url(#k)" stroke="none">
+<path d="M22-100V-20C22 40 18 90 14 140H60V-100Z" fill="#de5c8c"/>
+<path d="M-29-74H-15V-20C-15 40-13 80-10 100Q-14 114-19 104C-24 80-29 40-29-20Z" fill="#fbb6da"/>
+<path d="M-50-39Q0-28.5 50-48V-17Q0-.5-50-12Z" fill="url(#y)" stroke="#e8973f" stroke-width="2"/>
+</g>
+<use href="#T" fill="none"/>
+</g>
+<g transform="translate(91.9 188.4) rotate(30)" stroke-linejoin="round">
+<path d="M-31.5 10C-34 40-33 100-30 124Q-25 148 4 148Q35 148 38 124C40 100 38 40 32.5 10A32 8 0 0 0-31.5 10Z" fill="url(#c)" stroke="#9c2660" stroke-width="4"/>
+<ellipse cx=".5" cy="10" rx="32" ry="7.5" fill="#fcb0d5" stroke="#9c2660" stroke-width="3.5"/>
+<ellipse cx="0" cy="10" rx="25" ry="4.5" fill="#d4508a"/>
+<path d="M-12 13.5L-12.5-100H3.5L7.5 13.5Z" fill="url(#s)"/>
+<path d="M-12 13.5L-12.5-100M3.5-100L7.5 13.5" stroke="#4d204c" stroke-width="3"/>
+<g fill="#7c3f74" stroke="#5b2756" stroke-width="2.5">
+<rect x="-11" y="-212" width="14" height="112" rx="6"/>
+<use href="#L" transform="translate(-1 -207) scale(.4 .8)"/>
+<use href="#L" transform="translate(0 -199) scale(.68 .9)"/>
+<use href="#L" y="-187"/>
+<use href="#L" y="-173.5"/>
+<use href="#L" y="-159.5"/>
+<use href="#L" y="-145.5"/>
+<use href="#L" y="-131.5"/>
+<use href="#L" y="-118"/>
+<use href="#L" transform="translate(-2 -105) scale(.65 .9)"/>
+</g>
+</g>
+</svg>

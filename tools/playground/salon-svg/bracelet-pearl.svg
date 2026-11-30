@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="314" height="237" viewBox="0 0 314 237">
+<radialGradient id="g" cx=".45" cy=".42" r=".6" fx=".34" fy=".3"><stop offset=".1" stop-color="#fffdfc"/><stop offset=".45" stop-color="#f3e8e5"/><stop offset=".78" stop-color="#e8d3cd"/><stop offset="1" stop-color="#e0c6c0"/></radialGradient>
+<symbol id="h" viewBox="-10 -10 20 20"><path d="M-7.6 1.6C-8.6-4.6-4.2-8.2 1-7.7C-3.2-6.6-6.4-3.2-7.6 1.6Z" fill="#fff" stroke="none" opacity=".9"/></symbol>
+<g fill="url(#g)" stroke="#b3989e" stroke-width="4.4">
+<circle cx="145" cy="27.6" r="26"/><use href="#h" x="119" y="1.6" width="52" height="52"/>
+<circle cx="193.7" cy="29.3" r="26.2"/><use href="#h" x="167.5" y="3.1" width="52.4" height="52.4"/>
+<circle cx="98.8" cy="36.4" r="25.6"/><use href="#h" x="73.2" y="10.8" width="51.2" height="51.2"/>
+<circle cx="237.9" cy="45.4" r="26"/><use href="#h" x="211.9" y="19.4" width="52" height="52"/>
+<circle cx="58.6" cy="57.3" r="25.6"/><use href="#h" x="33" y="31.7" width="51.2" height="51.2"/>
+<circle cx="270.9" cy="74.6" r="26.4"/><use href="#h" x="244.5" y="48.2" width="52.8" height="52.8"/>
+<circle cx="30.5" cy="91.7" r="26.4"/><use href="#h" x="4.1" y="65.3" width="52.8" height="52.8"/>
+<circle cx="283.9" cy="116.3" r="27"/><use href="#h" x="256.9" y="89.3" width="54" height="54"/>
+<circle cx="29.9" cy="136.9" r="27.8"/><use href="#h" x="2.1" y="109.1" width="55.6" height="55.6"/>
+<circle cx="262.9" cy="158.6" r="29"/><use href="#h" x="233.9" y="129.6" width="58" height="58"/>
+<circle cx="60.7" cy="174" r="29.7"/><use href="#h" x="31" y="144.3" width="59.4" height="59.4"/>
+<circle cx="220.9" cy="190.4" r="30.1"/><use href="#h" x="190.8" y="160.3" width="60.2" height="60.2"/>
+<circle cx="108.5" cy="196.8" r="30.7"/><use href="#h" x="77.8" y="166.1" width="61.4" height="61.4"/>
+<circle cx="165.7" cy="202.7" r="31.7"/><use href="#h" x="134" y="171" width="63.4" height="63.4"/>
+</g></svg>

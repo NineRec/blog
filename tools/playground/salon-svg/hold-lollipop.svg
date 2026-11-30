@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="241" height="360" viewBox="0 0 241 360">
+<defs>
+<ellipse id="e" cx="120" cy="115" rx="118" ry="111.5"/>
+<clipPath id="c"><use href="#e"/></clipPath>
+<path id="s" d="M118 120C117 123.6 118 137.4 111.8 141.6C105.6 145.8 90.8 149.9 80.7 145.2C70.5 140.4 55.1 127.9 50.9 112.9C46.7 98 45.6 72.8 55.5 55.3C65.4 37.7 86.5 15.2 110.2 7.8C133.8 0.4 182.8 10.3 197.4 10.8A135 135 0 0 1 252.3 134.1C245.4 121.3 229.5 73.9 211.3 57.1C193 40.3 162.9 33.3 142.8 33.5C122.7 33.7 101.4 47.2 90.5 58.3C79.7 69.5 76.6 89.1 77.6 100.3C78.5 111.5 89.4 122.2 96.2 125.4C102.9 128.7 114.4 120.9 118 120Z"/>
+<path id="t" d="M96 250 44 287Q38 294 46 297L63 299 73 312Q78 318 83 311L110 255Z"/>
+<path id="l" d="M104 225C86 213 62 203 44 207C28 212 27 248 35 262C48 272 84 266 104 252Z"/>
+<linearGradient id="k"><stop offset=".25" stop-color="#f9e2b4"/><stop offset=".3" stop-color="#fcf0d8"/><stop offset=".55" stop-color="#fcf0d8"/><stop offset=".6" stop-color="#f9e2b4"/><stop offset=".75" stop-color="#f9e2b4"/><stop offset=".8" stop-color="#f6cd97"/></linearGradient>
+</defs>
+<g clip-path="url(#c)"><use href="#s" fill="#fbd71e"/><use href="#s" fill="#93d64a" transform="rotate(60 118 120)"/><use href="#s" fill="#46a8f5" transform="rotate(120 118 120)"/><use href="#s" fill="#c879f2" transform="rotate(180 118 120)"/><use href="#s" fill="#fa5fa0" transform="rotate(240 118 120)"/><use href="#s" fill="#fa8458" transform="rotate(300 118 120)"/>
+<circle cx="118" cy="120" r="7" fill="#d5dc52"/>
+<path d="M2 115A118 111.5 0 1 0 238 115A118 111.5 0 1 0 2 115ZM-6 107A118 111.5 0 1 0 230 107A118 111.5 0 1 0-6 107Z" fill="#4a1040" fill-opacity=".13" fill-rule="evenodd"/>
+<path d="M14 118C12 70 44 26 95 12C60 34 30 70 26 118C25 127 14 127 14 118Z" fill="#fff" fill-opacity=".4"/>
+</g>
+<use href="#e" fill="none" stroke="#bc2f66" stroke-width="5"/>
+<g fill="#fb5fa3" stroke="#c51e59" stroke-width="5" stroke-linejoin="round">
+<use href="#t"/><use href="#t" transform="matrix(-1 0 0 1 238 0)"/>
+<rect x="106.5" y="240" width="23" height="115.5" rx="11.5" fill="url(#k)" stroke="#c6863a" stroke-width="4.5"/>
+<use href="#l"/><use href="#l" transform="matrix(-1 0 0 1 238 0)"/>
+<circle cx="119" cy="236" r="14.5"/>
+</g>
+</svg>

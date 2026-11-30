@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="296" height="305" viewBox="0 0 296 305">
+<defs><linearGradient id="g" x2="0" y2="1"><stop offset=".05" stop-color="#f468b2"/><stop offset=".45" stop-color="#fd9ad2"/></linearGradient><clipPath id="c"><ellipse id="e" cx="148" cy="152.3" rx="137" ry="141"/></clipPath><clipPath id="t"><path id="p" d="M108 84 148 79 188 88 215 125 215 168 195 203 170 218 127 218 100 203 80 168 80 125Z"/></clipPath></defs>
+<ellipse cx="148" cy="152.3" rx="147.5" ry="151.5" fill="#c0104f"/>
+<g clip-path="url(#c)">
+<use href="#e" fill="#fc84c6"/>
+<path d="M188 88 215 125 306 96 246 18ZM215 168 195 203 264 270 310 192ZM170 218 127 218 100 318 198 318ZM100 203 80 168 -12 192 30 270Z" fill="#f3388f"/>
+<path d="M108 84 148 79 148 -16 66 -0ZM80 125 108 84 66 -0 -6 96Z" fill="#ffa3d8"/>
+<path d="M80 168 80 125 -6 96 -12 192Z" fill="#fc6db8"/>
+</g>
+<use href="#p" fill="url(#g)" stroke="#ffb0e0" stroke-width="4" stroke-linejoin="round"/>
+<g clip-path="url(#t)"><path d="M230 110V230H100Z" fill="#fec0ea"/></g>
+<path d="M24.9 130.6A125 125 0 0 1 126.3 29.2Q66.2 70.5 24.9 130.6Z" fill="#ffe9f6"/>
+</svg>

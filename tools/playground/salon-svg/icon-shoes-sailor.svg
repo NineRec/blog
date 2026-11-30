@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="217" height="195" viewBox="-11 -0 217 195">
+<defs><clipPath id="zl"><rect x="-9999" y="-9999" width="10184.0" height="19998"/></clipPath><clipPath id="zr"><rect x="185.0" y="-9999" width="9999" height="19998"/></clipPath><symbol id="zp" overflow="visible">
+<defs>
+<clipPath id="c"><path id="u" d="M14 36C6 46-1 58-4 70C-6 78-6 88-4 96C-2 108 8 117 22 121C36 125 52 126 66 126C82 126 98 125 110 121C124 117 135 108 138 94C140 84 139 72 136 62C133 50 128 38 121 28C114 18 100 10 76 10C52 10 36 14 28 20C22 25 18 30 14 36ZM36 42a41 18 0 1 0 82 0a41 18 0 1 0-82 0Z" fill-rule="evenodd" clip-rule="evenodd"/></clipPath>
+<g id="L" stroke="#7a0c10" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M28 6L33 16L24 19ZM114 8L119 22L110 17Z" fill="#c41f29"/>
+<ellipse cx="77" cy="42" rx="41" ry="18" fill="#9e1520" stroke="none"/>
+<ellipse cx="77" cy="50" rx="30" ry="9" fill="#d84651" stroke="none"/>
+<use href="#u" fill="#ec2a36" stroke="none"/>
+<g clip-path="url(#c)">
+<path d="M-8 82C20 104 112 104 142 84V130H-8Z" fill="#d9222f" stroke="none"/>
+<path d="M-1 66C2 52 10 40 22 32C16 46 13 60 13 78C7 76 1 72-1 66Z" fill="#f6646f" stroke="none"/>
+<path d="M26 77C36 67 56 62 82 64C60 68 44 73 31 83C27 83 24 80 26 77Z" fill="#f6646f" stroke="none"/>
+<path d="M-8 92C20 114 112 114 142 94V130H-8Z" fill="#c41f29"/>
+<path d="M-6 106C20 120 112 120 140 106" fill="none" stroke-width="2"/>
+</g>
+<use href="#u" fill="none"/>
+<path d="M30 18C50 4 100 1 120 11C125 19 128 30 129 42C124 30 104 24 77 24C55 24 40 28 34 36Z" fill="#ee3a44"/>
+<circle cx="24" cy="28" r="13.5" fill="#e8333d"/>
+<circle cx="24" cy="28" r="8" fill="none" stroke="#b5161f" stroke-width="2"/>
+</g>
+</defs>
+<g opacity=".08"><ellipse cx="67" cy="126" rx="66" ry="4.5"/><ellipse cx="303" cy="126" rx="66" ry="4.5"/></g>
+<use href="#L"/>
+<use href="#L" transform="matrix(-1 0 0 1 370 0)"/>
+</symbol></defs>
+<use href="#zp" clip-path="url(#zl)"/>
+<g transform="translate(-174.8 60.7)"><use href="#zp" clip-path="url(#zr)"/></g>
+</svg>

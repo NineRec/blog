@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="257" height="317" viewBox="0 0 257 317">
+<defs>
+<linearGradient id="h" x1="-21.5" x2="21.5" gradientUnits="userSpaceOnUse"><stop offset=".12" stop-color="#f989c2"/><stop offset=".16" stop-color="#fdd3ec"/><stop offset=".33" stop-color="#fdd3ec"/><stop offset=".37" stop-color="#fb82b8"/><stop offset=".76" stop-color="#fb82b8"/><stop offset=".8" stop-color="#ed6c9e"/></linearGradient>
+<linearGradient id="f" x1="-22" x2="22" gradientUnits="userSpaceOnUse"><stop offset=".14" stop-color="#b49ccb"/><stop offset=".17" stop-color="#efe6f7"/><stop offset=".38" stop-color="#efe6f7"/><stop offset=".41" stop-color="#d2c0e8"/><stop offset=".64" stop-color="#d2c0e8"/><stop offset=".67" stop-color="#bca6d1"/></linearGradient>
+<linearGradient id="d" x1="-35" x2="35" gradientUnits="userSpaceOnUse"><stop offset=".5" stop-color="#a05a40"/><stop offset=".7" stop-color="#8e492e"/></linearGradient>
+<clipPath id="k"><path id="b" d="M-23-104C-30-120-34.5-130-34.5-146C-34.5-166-18-177 0-177C18-177 34-166 34-146C34-130 30-120 23-104Z"/></clipPath>
+</defs>
+<g transform="translate(132.8 150.2) rotate(37.6)" stroke-width="3.5" stroke-linejoin="round">
+<use href="#b" fill="#e8a986"/>
+<path d="M-40-142L-34-146-30-140-26-149-22-142-17-150-13-143-8-151-4-144 0-151 4-144 8-150 13-143 18-150 22-142 27-149 31-141 35-146 40-142V-100H-40Z" fill="url(#d)" clip-path="url(#k)"/>
+<use href="#b" fill="none" stroke="#74381f"/>
+<path d="M-18.5-14C-19 20-21.5 50-21.5 90C-21.5 130-20 160-18 180Q-15 203 0 203Q15 203 18 180C20 160 21.5 130 21.5 90C21.5 50 19 20 18.5-14Z" fill="url(#h)" stroke="#b13574"/>
+<path d="M-22-106L-18.5-14H18.5L22-106Z" fill="url(#f)" stroke="#7a4f8b"/>
+</g>
+</svg>

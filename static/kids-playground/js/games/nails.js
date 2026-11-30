@@ -6,7 +6,7 @@ import { spray, pointer } from './salonkit.js';
 import { PROPS, HAND, BG } from '../salon/manifest.js';
 import { Rig } from '../salon/rig.js';
 import { PaintLayer, image } from '../salon/paint.js';
-import { Shelf, ART, img, backdrop } from '../salon/ui.js';
+import { Shelf, ART, img, url, backdrop } from '../salon/ui.js';
 import { prop, finishButton, placeOn, stageMid, SHELF_W, products, productArt } from '../salon/room.js';
 import { customer, look } from '../salon/look.js';
 
@@ -305,7 +305,7 @@ export default {
     function drawnRing(k, f) {
       const w = f.w + 12, th = Math.round(f.w * 0.2), gem = f.w * 0.8;
       const node = el('div', { class: 'sl-worn-ring sl-drawn-ring sl-removable', style: { left: `${f.ring[0] - w / 2}px`, top: `${f.ring[1] - th / 2}px`, width: `${w}px`, height: `${th}px` } });
-      node.innerHTML = `<i class="sl-band"></i>${PROPS[k] ? `<img src="${ART + PROPS[k].src}" alt="" draggable="false" style="width:${gem}px;left:${(w - gem) / 2}px;bottom:${th * 0.45 - gem * 0.58}px">` : ''}`;
+      node.innerHTML = `<i class="sl-band"></i>${PROPS[k] ? `<img src="${url(PROPS[k].src)}" alt="" draggable="false" style="width:${gem}px;left:${(w - gem) / 2}px;bottom:${th * 0.45 - gem * 0.58}px">` : ''}`;
       rig.slots.top.append(node);
       return node;
     }
@@ -350,7 +350,7 @@ export default {
         // without its worn picture: the bracelet seen from the side, its far half hidden behind the wrist
         const w = wr.w * 1.12;
         node = el('div', { class: 'sl-worn-bracelet sl-drawn-bracelet sl-removable', style: { left: `${wr.at[0] - w / 2}px`, top: `${wr.at[1] - w / 2}px`, width: `${w}px`, height: `${w}px` } });
-        node.innerHTML = `<img src="${ART + PROPS[k].src}" alt="" draggable="false">`;
+        node.innerHTML = `<img src="${url(PROPS[k].src)}" alt="" draggable="false">`;
         rig.slots.top.append(node);
       }
       node.dataset.key = k;

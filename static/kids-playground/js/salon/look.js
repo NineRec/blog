@@ -40,7 +40,7 @@ export function keepLook(patch = {}) {
   try { store.save(); } catch { /* storage full: the look lives on until the page closes */ }
 }
 /** What each room changes on her: playing a room again starts that part over. */
-const ZONES = { facial: { face: ['glow'] }, hair: ['hair', 'hairAcc'], makeup: { face: ['shadow', 'blush', 'lips', 'gloss', 'brows', 'lashes', 'lens', 'stickers'] }, nails: ['nails'], dressup: ['wear'] };
+const ZONES = { facial: { face: ['glow'] }, hair: ['hair', 'hairAcc'], makeup: { face: ['shadow', 'blush', 'lidPaint', 'cheeks', 'lips', 'gloss', 'brows', 'lashes', 'lens', 'stickers'] }, nails: ['nails'], dressup: ['wear'] };
 export function clearZone(zone) {
   const l = look(), z = ZONES[zone];
   if (!z) return;

@@ -2,7 +2,7 @@
 // her eyebrows, paint (dirt, makeup, a face mask), hair and things she wears. She breathes, blinks,
 // and pulls faces when something happens to her.
 import { el, rand } from '../core.js';
-import { ART } from './ui.js';
+import { url } from './ui.js';
 import { image } from './paint.js';
 import { reskin } from './tint.js';
 
@@ -47,7 +47,7 @@ export class Rig {
   }
   /** A picture of the character's own (skin coloured for this customer). */
   async layer(slot, spec, cls = '') {
-    const img = await image(ART + spec.src);
+    const img = await image(url(spec.src));
     const eye = this.def.eye && this.who.eyeCol && this.def.eye !== this.who.eyeCol ? [this.def.eye, this.who.eyeCol] : null;
     const skinned = this.def.skin && this.who.skin && (this.def.skin !== this.who.skin || eye);
     let node;
@@ -55,7 +55,7 @@ export class Rig {
       node = reskin(img, this.def.skin, this.who.skin, { eye, eyeBox: this.def.eyeBox, at: [spec.x, spec.y], k: img.naturalWidth / spec.w });
       node = node.cloneNode ? copyCanvas(node) : node;
     } else {
-      node = el('img', { src: ART + spec.src, alt: '', draggable: 'false' });
+      node = el('img', { src: url(spec.src), alt: '', draggable: 'false' });
     }
     node.classList.add('sl-layer');
     if (cls) node.classList.add(...cls.split(' '));
@@ -80,7 +80,16 @@ export class Rig {
     this.patches = { eyes: {}, mouth: {} };
     const d = this.def, jobs = [this.layer('base', d.base)];
     for (const group of ['eyes', 'mouth']) for (const [name, spec] of Object.entries(d[group] || {})) jobs.push(this.layer(group, spec, 'sl-patch').then((n) => { n.hidden = name !== keep[group]; this.patches[group][name] = n; }));
+    this.cover = null;
     await Promise.all(jobs);
+    if (this.coverOn) await this.lashCover(true);
+  }
+  /** Her own lashes under a patch of skin (while she wears mascara: the new lashes go elsewhere). */
+  async lashCover(on) {
+    this.coverOn = on;
+    if (on && !this.cover && this.def.lashCover) this.cover = this.layer('eyes', this.def.lashCover, 'sl-lash-cover');
+    const n = await this.cover;
+    if (n) n.hidden = !this.coverOn;
   }
   /** Show one eye or mouth patch (null = the picture's own). */
   set(group, name) {

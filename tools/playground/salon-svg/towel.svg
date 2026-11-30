@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="244" height="186" viewBox="0 0 244 186">
+<defs>
+<clipPath id="k"><path id="s" d="M44 28C52 12 62 4 85 4C130 6 190 15 215 24C232 30 238 45 237 60C236 75 232 85 227 90C238 93 241 108 239 122C236 140 215 150 200 162C192 170 185 178 170 180C120 176 60 166 25 158C12 155 7 148 8 138C8 130 12 125 18 123C8 121 3 110 4 96C5 72 34 46 44 28Z"/></clipPath>
+<clipPath id="u"><path d="M0 0H244V90L180 120 176 146 18 123 0 120Z"/></clipPath>
+</defs>
+<use href="#s" fill="#aef2c6"/>
+<g clip-path="url(#k)">
+<path d="M10 112C60 124 120 130 160 134C180 136 200 120 225 100L244 130 180 150 0 130Z" fill="#9aeabc"/>
+<path d="M0 150C60 160 120 168 165 170C185 170 210 145 235 120L244 186H0Z" fill="#8be2b0"/>
+<path d="M218 53C200 68 183 98 180 115C192 100 208 80 230 62Z" fill="#94e6b6"/>
+<path d="M44 30C30 45 14 70 10 95C22 70 40 40 70 14C60 14 50 22 44 30Z" fill="#d2fbdf"/>
+<g fill="none" stroke="#ebfdf1" stroke-width="6.5">
+<path d="M193 18Q145 75 133 122M203 20Q155 80 146 128" clip-path="url(#u)"/>
+<path d="M134 138V180M145.5 140V180"/>
+</g>
+</g>
+<g fill="none" stroke="#1db458" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<use href="#s"/>
+<path d="M18 123C60 128 120 136 150 141C165 144 172 146 180 145C195 142 210 128 221 115M218 53C200 68 183 98 180 115C179 122 184 122 190 117C200 107 213 97 227 90"/>
+</g>
+</svg>

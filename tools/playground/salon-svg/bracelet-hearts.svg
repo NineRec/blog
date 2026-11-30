@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="277" viewBox="0 0 300 277">
+<defs>
+<linearGradient id="g" x2="0" y2="1"><stop offset=".42" stop-color="#fbcd43"/><stop offset=".42" stop-color="#f8c232"/><stop offset=".72" stop-color="#f8c232"/><stop offset=".72" stop-color="#eaa622"/></linearGradient>
+<g id="r"><path d="M-30 0a30 23 0 1 0 60 0a30 23 0 1 0-60 0ZM-13 0a13 8.5 0 1 0 26 0a13 8.5 0 1 0-26 0Z" fill="url(#g)" fill-rule="evenodd" stroke="#a1600a" stroke-width="3"/><path d="M-21 -2A21.5 15.8 0 0 1 21 -2" fill="none" stroke="#fde27a" stroke-width="6" stroke-linecap="round"/></g>
+<g id="c"><rect x="-20" y="-10" width="40" height="20" rx="10" fill="url(#g)" stroke="#a1600a" stroke-width="3"/><path d="M-14-5.5Q-8-8.5 11-7Q-6-2.5-14-1Z" fill="#fde99a"/></g>
+<path id="p" d="M0-25C-10-45-50-45-50-10C-50 20-15 35 0 50C15 35 50 20 50-10C50-45 10-45 0-25Z"/>
+<g id="h"><use href="#p" fill="#fcc43a" stroke="#9c5800" stroke-width="5"/><use href="#p" transform="matrix(.74 0 0 .74 0 3)" fill="#fb6ea5"/><path d="M-30-10C-32-24-22-31-12-28C-23-26-27-18-26-7Z" fill="#ffc9e6"/></g>
+</defs>
+<use href="#r" transform="translate(118 23) rotate(-7.7)"/>
+<use href="#r" transform="translate(182 23.5) rotate(2.7)"/>
+<use href="#r" transform="translate(237 43) rotate(10.6)"/>
+<use href="#r" transform="translate(274 79.2) rotate(67)"/>
+<use href="#r" transform="translate(271.5 124.1) rotate(-31.4)"/>
+<use href="#r" transform="translate(215.5 154.1) rotate(-12.5)"/>
+<use href="#r" transform="translate(152.5 166) rotate(5.5)"/>
+<use href="#r" transform="translate(86 157.2) rotate(5.3)"/>
+<use href="#r" transform="translate(31 124) rotate(19.5)"/>
+<use href="#r" transform="translate(26 75.1) rotate(-55.2)"/>
+<use href="#r" transform="translate(63.6 39.5) rotate(-22.6)"/>
+<use href="#c" transform="translate(150 23.2) rotate(0.4)"/>
+<use href="#c" transform="translate(209.5 33.2) rotate(19.5)"/>
+<use href="#c" transform="translate(255.5 61.1) rotate(44.4)"/>
+<use href="#c" transform="translate(272.8 101.7) rotate(-86.8)"/>
+<use href="#c" transform="translate(243.5 139.1) rotate(-28.2)"/>
+<use href="#c" transform="translate(184 160.1) rotate(-10.7)"/>
+<use href="#c" transform="translate(119.2 161.6) rotate(7.5)"/>
+<use href="#c" transform="translate(58.5 140.6) rotate(31.1)"/>
+<use href="#c" transform="translate(28.5 99.5) rotate(84.2)"/>
+<use href="#c" transform="translate(44.8 57.3) rotate(-43.4)"/>
+<use href="#c" transform="translate(90.8 31.2) rotate(-16.9)"/>
+<g fill="url(#g)" stroke="#a1600a" stroke-width="3"><rect x="45" y="152" width="15" height="28" rx="7.5"/><rect x="236" y="151" width="15" height="28" rx="7.5"/><rect x="143.5" y="167.5" width="20" height="40" rx="10"/></g>
+<use href="#h" transform="translate(48 203) rotate(7) scale(.68)"/>
+<use href="#h" transform="translate(253 204) rotate(-7) scale(.68)"/>
+<use href="#h" transform="translate(152 233.5) scale(.89 .86)"/>
+</svg>

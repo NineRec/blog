@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="246" viewBox="0 0 288 246">
+<defs>
+<path id="o" d="M4 150C4 215 60 241.5 144 241.5S284 215 284 150C284 120 258 94 228 84H60C30 94 4 120 4 150Z"/>
+<path id="s" d="M144 3.5C152 3.5 158 8 163 14L181 42Q186 48 196 48L218 49C236 52 241 62 238 74C236 84 232 88 224 94L210 106Q203 112 204 122L206 150C207 162 204 168 196 169C186 170 178 168 170 162L150 148Q144 144 138 148L118 162C110 168 102 170 92 169C84 168 81 162 82 150L84 122Q85 112 78 106L64 94C56 88 52 84 50 74C47 62 52 52 70 49L92 48Q102 48 107 42L125 14C130 8 136 3.5 144 3.5Z"/>
+<clipPath id="c"><use href="#o"/></clipPath><clipPath id="k"><use href="#s"/></clipPath>
+<mask id="m"><rect width="288" height="246" fill="#fff"/><path id="h" d="M39 160A104 20 0 0 1 247 160A104 46 0 0 1 39 160Z"/></mask>
+</defs>
+<g mask="url(#m)">
+<use href="#o" fill="#fbc63a" stroke="#9b5b00" stroke-width="4.5"/>
+<g clip-path="url(#c)" fill="#e69a12"><use href="#o" y="-9" fill="none" stroke="#eba51c" stroke-width="10"/><ellipse cx="143.5" cy="158" rx="121.5" ry="48"/></g>
+<use href="#h" fill="none" stroke="#9b5b00" stroke-width="9"/>
+</g>
+<path d="M46 94C34 104 24 116 20 130C24 126 28 118 34 112C38 107 44 103 49 101Z" fill="#fde69a"/>
+<use href="#s" fill="#fbbd0a"/>
+<g clip-path="url(#k)"><use href="#s" x="-3" y="-9" fill="#fce634"/><path d="M134 16C128 26 120 40 110 50C100 56 80 56 62 60C70 66 96 64 112 58C124 50 132 34 134 16Z" fill="#fdf4c0"/></g>
+<use href="#s" fill="none" stroke="#9b5b00" stroke-width="5"/>
+</svg>

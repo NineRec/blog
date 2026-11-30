@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="182" viewBox="0 0 252 182">
+<radialGradient id="g" cx=".45" cy=".42" r=".6" fx=".34" fy=".3"><stop offset=".1" stop-color="#fdfdfd"/><stop offset=".45" stop-color="#f2eff2"/><stop offset=".78" stop-color="#d9d0da"/><stop offset="1" stop-color="#cbbecc"/></radialGradient>
+<symbol id="h" viewBox="-10 -10 20 20"><path d="M-7.6 1.6C-8.6-4.6-4.2-8.2 1-7.7C-3.2-6.6-6.4-3.2-7.6 1.6Z" fill="#fff" stroke="none" opacity=".9"/></symbol>
+<g fill="url(#g)" stroke="#978799" stroke-width="3.4">
+<circle cx="26.5" cy="168" r="10.3"/><use href="#h" x="16.2" y="157.7" width="20.6" height="20.6"/>
+<circle cx="223.4" cy="168" r="10.7"/><use href="#h" x="212.7" y="157.3" width="21.4" height="21.4"/>
+<circle cx="19.6" cy="147.3" r="12"/><use href="#h" x="7.6" y="135.3" width="24" height="24"/>
+<circle cx="230.6" cy="147.3" r="12.1"/><use href="#h" x="218.5" y="135.2" width="24.2" height="24.2"/>
+<circle cx="16.6" cy="122.5" r="14.6"/><use href="#h" x="2" y="107.9" width="29.2" height="29.2"/>
+<circle cx="234.3" cy="122.7" r="14.5"/><use href="#h" x="219.8" y="108.2" width="29" height="29"/>
+<circle cx="20.5" cy="95.8" r="15.4"/><use href="#h" x="5.1" y="80.4" width="30.8" height="30.8"/>
+<circle cx="230.7" cy="95" r="16.4"/><use href="#h" x="214.3" y="78.6" width="32.8" height="32.8"/>
+<circle cx="32.1" cy="68.4" r="17.4"/><use href="#h" x="14.7" y="51" width="34.8" height="34.8"/>
+<circle cx="217.9" cy="66.5" r="17.3"/><use href="#h" x="200.6" y="49.2" width="34.6" height="34.6"/>
+<circle cx="56.4" cy="45.7" r="18.1"/><use href="#h" x="38.3" y="27.6" width="36.2" height="36.2"/>
+<circle cx="193.9" cy="44" r="18.3"/><use href="#h" x="175.6" y="25.7" width="36.6" height="36.6"/>
+<circle cx="87.5" cy="29.8" r="18.1"/><use href="#h" x="69.4" y="11.7" width="36.2" height="36.2"/>
+<circle cx="162.1" cy="29.8" r="17.9"/><use href="#h" x="144.2" y="11.9" width="35.8" height="35.8"/>
+<circle cx="124.8" cy="23.1" r="21.4"/><use href="#h" x="103.4" y="1.7" width="42.8" height="42.8"/>
+</g></svg>

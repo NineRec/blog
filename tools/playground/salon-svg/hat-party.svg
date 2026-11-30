@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="225" height="277" viewBox="0 0 225 277">
+<defs>
+<path id="t" d="M0 180Q112.5 153 225 61"/>
+<g id="p"><circle cx="113" cy="17" r="16"/><circle cx="88" cy="22" r="14"/><circle cx="138" cy="22" r="14"/><circle cx="81" cy="44" r="14"/><circle cx="146" cy="38" r="13"/><circle cx="93" cy="55" r="12"/><circle cx="117" cy="57" r="12"/><circle cx="139" cy="54" r="12"/><circle cx="113" cy="38" r="24"/></g>
+<g id="b"><circle cx="17" cy="229" r="16"/><circle cx="41" cy="241" r="19.5"/><circle cx="64" cy="249" r="19.5"/><circle cx="88" cy="254" r="19.5"/><circle cx="112" cy="256" r="19.5"/><circle cx="135" cy="254" r="19.5"/><circle cx="159" cy="249" r="19.5"/><circle cx="182" cy="241" r="19.5"/><circle cx="206" cy="229" r="16"/><path d="M20 222Q112 274 204 222V238Q112 290 20 238Z"/></g>
+<clipPath id="c"><path id="k" d="M112 20L9 240H217Z"/></clipPath>
+<clipPath id="d"><use href="#p"/></clipPath>
+<clipPath id="e"><use href="#b"/></clipPath>
+</defs>
+<use href="#k" fill="#fbabd3"/>
+<g clip-path="url(#c)">
+<g fill="none" stroke-width="37"><use href="#t" stroke="#fce64c" y="-36"/><use href="#t" stroke="#53d9d4"/><use href="#t" stroke="#b260e7" y="73"/><use href="#t" stroke="#f763a3" y="-72"/></g>
+<path d="M120 20L131 20L222 240H200Z" fill="#000" fill-opacity=".1"/>
+<path d="M105 40L112 48L50 190Q44 200 40 190Z" fill="#fff" fill-opacity=".35"/>
+</g>
+<use href="#k" fill="none" stroke="#5a1a86" stroke-width="4" stroke-linejoin="round"/>
+<g fill="#fddc3e">
+<use href="#p" stroke="#ba6c02" stroke-width="7"/><use href="#p"/>
+<use href="#b" stroke="#ba6c02" stroke-width="7"/><use href="#b"/>
+</g>
+<circle cx="113" cy="90" r="40" fill="#fcc11a" clip-path="url(#d)"/>
+<ellipse cx="112" cy="290" rx="110" ry="30" fill="#fcc11a" clip-path="url(#e)"/>
+<path d="M80 33C80 20 92 9 106 8C95 14 89 22 88 34Z" fill="#fdf38a"/>
+<path d="M12 222C14 214 26 210 36 214C28 216 22 220 18 228Z" fill="#fdf38a"/>
+</svg>

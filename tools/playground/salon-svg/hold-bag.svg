@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="359" height="360" viewBox="0 0 359 360">
+<defs>
+<path id="b" d="M65 131.5H294Q318 131.5 321.5 158C325 190 351 250 356.5 295Q359 335 330 348Q290 357.5 179.5 357.5Q69 357.5 29 348Q0 335 2.5 295C8 250 34 190 37.5 158Q41 131.5 65 131.5Z"/>
+<clipPath id="c"><use href="#b"/></clipPath>
+<path id="h" d="M85.5 103C92-13 264-13 271 103" fill="none"/>
+<path id="t" d="M122 240 90 275Q86 280 93 282L118 288 133 306Q138 312 143 305L183 234Z"/>
+<path id="l" d="M168 195C150 182 135 165 117 164C95 163 90 185 90 205C90 230 95 246 115 245C135 244 150 240 168 236Z"/>
+</defs>
+<g fill="none" stroke-width="15" stroke="#cb6006"><circle id="r" cx="82.5" cy="122" r="18"/><circle cx="275.5" cy="122" r="18"/></g>
+<g fill="none" stroke-width="8" stroke="#f9c21a"><circle cx="82.5" cy="122" r="18"/><circle cx="275.5" cy="122" r="18"/></g>
+<use href="#h" stroke="#c72867" stroke-width="30" stroke-linecap="round"/>
+<use href="#h" stroke="#fa7db3" stroke-width="20" stroke-linecap="round"/>
+<path d="M79.5 103C86-19 270-19 277 103" fill="none" stroke="#fc9ec8" stroke-width="4.5" stroke-linecap="round"/>
+<use href="#b" fill="#fb7fb8"/>
+<g clip-path="url(#c)">
+<path d="M0 320Q180 345 359 320V360H0Z" fill="#f965a3"/>
+<path d="M27 196Q183 300 339 196V120H27Z" fill="#fbb3d1"/>
+<path d="M22 300C24 260 30 225 38 210L46 215C38 235 34 260 34 300Z" fill="#fcb0d6"/>
+<path d="M27 196Q183 300 339 196" fill="none" stroke="#c62867" stroke-width="7"/>
+</g>
+<use href="#b" fill="none" stroke="#c62867" stroke-width="5.5" stroke-linejoin="round"/>
+<g fill="#fc6aa6" stroke="#c62867" stroke-width="5" stroke-linejoin="round">
+<use href="#t"/><use href="#t" transform="matrix(-1 0 0 1 366 0)"/>
+<use href="#l"/><use href="#l" transform="matrix(-1 0 0 1 366 0)"/>
+</g>
+<path d="M100 200C98 180 106 170 120 172C110 178 106 188 106 202C106 208 100 207 100 200ZM266 200C268 180 260 170 246 172C256 178 260 188 260 202C260 208 266 207 266 200Z" fill="#fda9d1"/>
+<rect x="163" y="190" width="40" height="45" rx="17" fill="#fb75ad" stroke="#c62867" stroke-width="5"/>
+</svg>

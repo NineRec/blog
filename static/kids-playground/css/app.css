@@ -656,5 +656,18 @@ svg.salon-svg { position: absolute; left: 0; top: 0; display: block; overflow: v
 .sl-drawn-ring img { position: absolute; height: auto; clip-path: inset(0 0 58% 0); filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .25)); }
 .sl-drawn-bracelet { position: absolute; transform-origin: 50% 50%; }
 .sl-drawn-bracelet img { width: 100%; height: 100%; object-fit: contain; transform: scaleY(.36); -webkit-mask-image: linear-gradient(to bottom, transparent 47%, #000 53%); mask-image: linear-gradient(to bottom, transparent 47%, #000 53%); filter: drop-shadow(0 4px 3px rgba(0, 0, 0, .25)); }
-/* mascara is drawn for open eyes: shut, smiling or squinting, the lashes would hang in the air */
-[data-eyes="shut"] .sl-lashes, [data-eyes="happy"] .sl-lashes, [data-eyes="squint"] .sl-lashes { visibility: hidden; }
+/* eyeshadow is painted on her closed lids; with her eyes open (or smiling, squinting) the eyes cover it, and her
+   wide-open eyes are bigger than that, so it waits for them */
+.sl-rig:not([data-eyes="shut"]) .pl-shadow { -webkit-mask: var(--eyes-open) 0 0 / 100% 100% no-repeat; mask: var(--eyes-open) 0 0 / 100% 100% no-repeat; }
+[data-eyes="wide"] .pl-shadow { visibility: hidden; }
+/* where to paint: a dashed outline, marching */
+.sl-zone { position: absolute; left: 0; top: 0; pointer-events: none; }
+.sl-zone svg { display: block; overflow: visible; }
+.sl-zone g { fill: none; stroke-linecap: round; stroke-dasharray: 13 11; animation: sl-march 1.4s linear infinite; }
+.sl-zone-under { stroke: rgba(150, 60, 90, .45); stroke-width: 8; }
+.sl-zone-dash { stroke: #fff; stroke-width: 4.5; }
+@keyframes sl-march { to { stroke-dashoffset: -24; } }
+/* mascara is drawn for open eyes: shut, smiling or squinting, the lashes would hang in the air (wide eyes are bigger:
+   their own lashes show for that moment), and the patch over her own lashes goes with it */
+[data-eyes="shut"] :is(.sl-lashes, .sl-lash-cover), [data-eyes="happy"] :is(.sl-lashes, .sl-lash-cover),
+[data-eyes="squint"] :is(.sl-lashes, .sl-lash-cover), [data-eyes="wide"] :is(.sl-lashes, .sl-lash-cover) { visibility: hidden; }

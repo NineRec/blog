@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="292" height="293" viewBox="0 0 292 293">
+<radialGradient id="g" gradientUnits="userSpaceOnUse" r="113"><stop offset=".35" stop-color="#f5c806"/><stop offset=".65" stop-color="#fcd213"/></radialGradient>
+<ellipse cx="145.9" cy="146.2" rx="146.3" ry="143.8" transform="rotate(124 145.9 146.2)" fill="#d39401"/>
+<circle cx="145.9" cy="146.2" r="138.5" fill="#fdd925"/>
+<circle cx="145.9" cy="146.2" r="126.5" fill="#fcf4c7"/>
+<g transform="translate(145.9 146.2) rotate(13)">
+<g id="s"><path d="M33 0L99.4 27.1A103 103 0 0 0 99.4-27.1Z" fill="url(#g)" stroke="url(#g)" stroke-width="20" stroke-linejoin="round"/>
+<path d="M101.3-23.4A104 104 0 0 1 101.3 23.4Q92 0 101.3-23.4Z" fill="#fee14e"/></g>
+<use href="#s" transform="rotate(45)"/><use href="#s" transform="rotate(90)"/><use href="#s" transform="rotate(135)"/><use href="#s" transform="rotate(180)"/><use href="#s" transform="rotate(225)"/><use href="#s" transform="rotate(270)"/><use href="#s" transform="rotate(315)"/>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="312" height="115" viewBox="0 0 312 115">
+<defs>
+<linearGradient id="b" x2="0" y2="1"><stop offset=".15" stop-color="#cbbaf6"/><stop offset=".15" stop-color="#f0e6fd"/><stop offset=".26" stop-color="#f0e6fd"/><stop offset=".26" stop-color="#cdbff4"/><stop offset=".52" stop-color="#cdbff4"/><stop offset=".52" stop-color="#b09edd"/></linearGradient>
+<linearGradient id="t" x2="0" y2="1"><stop offset=".22" stop-color="#c987ea"/><stop offset=".22" stop-color="#f7d6fe"/><stop offset=".36" stop-color="#f7d6fe"/><stop offset=".36" stop-color="#c687e8"/><stop offset=".64" stop-color="#c687e8"/><stop offset=".64" stop-color="#a464cb"/></linearGradient>
+<linearGradient id="h" x2="0" y2="1"><stop offset=".72" stop-color="#fc5eaa"/><stop offset=".72" stop-color="#e93a93"/></linearGradient>
+<clipPath id="c"><path id="a" d="M150 58C155 42 164 24 180 13 190 7 204 3.5 218 3.5C226 3.5 229 10 223 14 214 21 204 25 198 30 190 37 186 46 186 60L171 84 158 72Z"/></clipPath>
+</defs>
+<g stroke-width="4" stroke-linejoin="round">
+<rect x="31" y="57.5" width="160" height="47" fill="url(#b)" stroke="#6d55a6"/>
+<path d="M33 57.5H28C12 57.5 2.5 68 2.5 81S12 104.5 28 104.5H33Z" fill="url(#t)" stroke="#7b3aa5"/>
+<g stroke="#bd196e"><path d="M193 56C215 56 240 52 272 51.5 296 51 309.5 62 309.5 80S296 111.5 276 111.5C250 111.5 225 108 193 107Z" fill="url(#h)"/>
+<rect x="182" y="51.5" width="13" height="60" rx="6.5" fill="#f54fa5"/></g>
+</g>
+<path d="M207 66C230 61 260 58 284 60 291 61 291 66 284 66 260 66 232 68 211 71 205 72 203 67 207 66Z" fill="#fdb0de"/>
+<use href="#a" fill="#bdaae9"/>
+<path d="M146 58C151 41 161 22 178 11 188 4 204 1.5 218 1.5" fill="none" stroke="#f5eafe" stroke-width="12" clip-path="url(#c)"/>
+<g stroke="#6d55a6" stroke-width="4" stroke-linejoin="round">
+<use href="#a" fill="none"/>
+<ellipse cx="171" cy="84" rx="16" ry="18" fill="#cbb6f5"/>
+<circle cx="167" cy="82" r="12.5" fill="#d8c9f9" stroke-width="3.5"/>
+</g>
+<path d="M158 84C157 77 161 73 167 72 163 75 162 79 162 85 160 88 158 87 158 84Z" fill="#f3ebfe"/>
+</svg>
